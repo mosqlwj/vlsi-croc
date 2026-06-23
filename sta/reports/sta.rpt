@@ -1,0 +1,68 @@
+Startpoint: _49585_ (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: _49743_ (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _49585_/CLK (sg13g2_dfrbpq_1)
+   5.72    5.72 ^ _49585_/Q (sg13g2_dfrbpq_1)
+   1.13    6.85 v _24571_/Y (sg13g2_inv_1)
+   0.30    7.15 v _25421_/X (sg13g2_buf_1)
+   0.12    7.27 ^ _25788_/Y (sg13g2_nor3_1)
+   0.08    7.35 v _25789_/Y (sg13g2_a21oi_1)
+   0.18    7.53 ^ _25793_/Y (sg13g2_o21ai_1)
+   0.08    7.61 v _25794_/Y (sg13g2_nand2_1)
+   0.06    7.68 ^ _25805_/Y (sg13g2_nand3_1)
+   0.06    7.74 v _25806_/Y (sg13g2_nor2_1)
+   0.26    7.99 ^ _25808_/Y (sg13g2_nor3_1)
+   0.31    8.30 ^ _25809_/Y (sg13g2_xnor2_1)
+   0.19    8.49 ^ _25811_/X (sg13g2_and2_1)
+   0.12    8.61 v _25813_/Y (sg13g2_a22oi_1)
+   0.15    8.76 v _26033_/X (sg13g2_or2_1)
+   0.11    8.88 ^ _26669_/Y (sg13g2_o21ai_1)
+   0.18    9.05 ^ _26670_/X (sg13g2_buf_1)
+   0.10    9.16 ^ _27009_/X (sg13g2_a21o_1)
+   0.09    9.25 v _27100_/Y (sg13g2_nand4_1)
+   0.25    9.50 ^ _27139_/Y (sg13g2_nor4_1)
+   0.20    9.71 v _27238_/Y (sg13g2_nand3_1)
+   0.15    9.85 ^ _27239_/Y (sg13g2_xnor2_1)
+   0.09    9.95 v _27342_/Y (sg13g2_o21ai_1)
+   0.35   10.29 ^ _27749_/Y (sg13g2_a221oi_1)
+   0.16   10.45 ^ _27786_/Y (sg13g2_nand3b_1)
+   0.13   10.58 ^ _27787_/X (sg13g2_a21o_1)
+   0.16   10.74 ^ _27789_/X (sg13g2_and4_1)
+   0.10   10.84 v _27795_/Y (sg13g2_a22oi_1)
+   0.10   10.94 ^ _27931_/Y (sg13g2_a221oi_1)
+   0.17   11.11 ^ _27932_/X (sg13g2_buf_1)
+   0.10   11.21 v _27933_/X (sg13g2_xor2_1)
+   0.28   11.49 ^ _30599_/Y (sg13g2_a221oi_1)
+   0.18   11.67 ^ _33451_/X (sg13g2_a21o_1)
+   0.06   11.73 v _33452_/Y (sg13g2_nor4_1)
+   0.14   11.87 ^ _33474_/Y (sg13g2_o21ai_1)
+   0.17   12.04 ^ _33506_/X (sg13g2_and3_1)
+   0.07   12.11 v _35931_/Y (sg13g2_nand3_1)
+   0.13   12.24 v _35932_/X (sg13g2_buf_1)
+   0.10   12.34 ^ _36081_/Y (sg13g2_o21ai_1)
+   0.12   12.46 ^ _36085_/X (sg13g2_a21o_1)
+   0.12   12.58 ^ _36086_/X (sg13g2_buf_1)
+   0.23   12.80 ^ _36100_/X (sg13g2_buf_1)
+   0.20   13.01 v _36105_/X (sg13g2_mux2_1)
+   0.00   13.01 v _49743_/D (sg13g2_dfrbpq_1)
+          13.01   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _49743_/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+         -13.01   data arrival time
+---------------------------------------------------------
+          -3.13   slack (VIOLATED)
+
+

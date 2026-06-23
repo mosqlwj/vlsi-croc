@@ -1,0 +1,47 @@
+
+65. Printing statistics.
+
+=== croc_chip ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    47840 wires
+   109359 wire bits
+     1488 public wires
+    18197 public wire bits
+       48 ports
+       48 port bits
+    30371 cells
+      228   $scopeinfo
+        2   RM_IHPSG13_1P_256x64_c2_bm_bist
+        9   sg13g2_IOPadIn
+       32   sg13g2_IOPadInOut30mA
+        7   sg13g2_IOPadOut16mA
+      364   sg13g2_a21o_1
+     2099   sg13g2_a21oi_1
+      420   sg13g2_a221oi_1
+     1007   sg13g2_a22oi_1
+      750   sg13g2_and2_1
+      104   sg13g2_and3_1
+       72   sg13g2_and4_1
+     2977   sg13g2_buf_1
+     5270   sg13g2_dfrbpq_1
+      845   sg13g2_inv_1
+     4216   sg13g2_mux2_1
+      898   sg13g2_mux4_1
+     2725   sg13g2_nand2_1
+      454   sg13g2_nand2b_1
+      824   sg13g2_nand3_1
+      126   sg13g2_nand3b_1
+      197   sg13g2_nand4_1
+     2074   sg13g2_nor2_1
+      387   sg13g2_nor2b_1
+      736   sg13g2_nor3_1
+      163   sg13g2_nor4_1
+     2473   sg13g2_o21ai_1
+      178   sg13g2_or2_1
+       67   sg13g2_or3_1
+       36   sg13g2_or4_1
+      411   sg13g2_xnor2_1
+      220   sg13g2_xor2_1
+

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "synthflow"
+version = "0.1.0"
+description = "Pluggable Yosys synthesis flow component for RTL-to-GDS pipelines"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+authors = [
+    {name = "SynthFlow Contributors"},
+]
+keywords = ["yosys", "synthesis", "rtl", "eda", "asic", "fpga"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Build Tools",
+]
+
+dependencies = [
+    "pyyaml>=5.0",
+]
+
+[project.optional-dependencies]
+jinja2 = ["jinja2>=3.0"]
+dev = [
+    "pytest>=7.0",
+    "jinja2>=3.0",
+    "pyyaml>=5.0",
+]
+
+[project.urls]
+Repository = "https://github.com/pulp-platform/croc"
+
+[tool.setuptools.packages.find]
+include = ["synthflow*"]
+
+[tool.setuptools.package-data]
+synthflow = ["templates/*.j2", "examples/*.yaml"]

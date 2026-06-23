@@ -1,0 +1,10 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.57+72 (git sha1 fa02d71f6, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+
+-- Executing script file `/home/lwj/croc/build/synth/ihp13_croc/run_yosys.tcl' --
+ERROR: No such command: yosys (type 'help' for a command overview)

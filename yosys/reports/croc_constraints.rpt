@@ -1,0 +1,5123 @@
+
+55. Printing statistics.
+
+=== addr_decode$croc_chip.i_croc_soc.i_croc.i_addr_decode_periphs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      521 wire bits
+        7 public wires
+      521 public wire bits
+        7 ports
+      521 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_addr_decode_periphs.i_addr_decode_dync
+
+=== addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_addr_decode ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      425 wire bits
+        7 public wires
+      425 public wire bits
+        7 ports
+      425 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_addr_decode.i_addr_decode_dync
+
+=== addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_addr_decode ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      425 wire bits
+        7 public wires
+      425 public wire bits
+        7 ports
+      425 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_addr_decode.i_addr_decode_dync
+
+=== addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_addr_decode ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      425 wire bits
+        7 public wires
+      425 public wire bits
+        7 ports
+      425 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_addr_decode.i_addr_decode_dync
+
+=== addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_addr_decode ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      425 wire bits
+        7 public wires
+      425 public wire bits
+        7 ports
+      425 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_addr_decode.i_addr_decode_dync
+
+=== addr_decode$croc_chip.i_croc_soc.i_user.i_addr_decode_periphs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      229 wire bits
+        7 public wires
+      229 public wire bits
+        7 ports
+      229 port bits
+        1 submodules
+        1   addr_decode_dync$croc_chip.i_croc_soc.i_user.i_addr_decode_periphs.i_addr_decode_dync
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_addr_decode_periphs.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       53 wires
+      587 wire bits
+        8 public wires
+      522 public wire bits
+        8 ports
+      522 port bits
+       48 cells
+        1   $and_1
+        5   $ge_32
+        5   $logic_and_1
+        5   $logic_not_32
+        5   $logic_or_1
+        5   $lt_32
+        9   $mux_1
+       11   $mux_3
+        2   $not_1
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_addr_decode.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       44 wires
+      478 wire bits
+        8 public wires
+      426 public wire bits
+        8 ports
+      426 port bits
+       39 cells
+        1   $and_1
+        4   $ge_32
+        4   $logic_and_1
+        4   $logic_not_32
+        4   $logic_or_1
+        4   $lt_32
+        7   $mux_1
+        9   $mux_3
+        2   $not_1
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_addr_decode.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       44 wires
+      478 wire bits
+        8 public wires
+      426 public wire bits
+        8 ports
+      426 port bits
+       39 cells
+        1   $and_1
+        4   $ge_32
+        4   $logic_and_1
+        4   $logic_not_32
+        4   $logic_or_1
+        4   $lt_32
+        7   $mux_1
+        9   $mux_3
+        2   $not_1
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_addr_decode.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       44 wires
+      478 wire bits
+        8 public wires
+      426 public wire bits
+        8 ports
+      426 port bits
+       39 cells
+        1   $and_1
+        4   $ge_32
+        4   $logic_and_1
+        4   $logic_not_32
+        4   $logic_or_1
+        4   $lt_32
+        7   $mux_1
+        9   $mux_3
+        2   $not_1
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_addr_decode.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       44 wires
+      478 wire bits
+        8 public wires
+      426 public wire bits
+        8 ports
+      426 port bits
+       39 cells
+        1   $and_1
+        4   $ge_32
+        4   $logic_and_1
+        4   $logic_not_32
+        4   $logic_or_1
+        4   $lt_32
+        7   $mux_1
+        9   $mux_3
+        2   $not_1
+
+=== addr_decode_dync$croc_chip.i_croc_soc.i_user.i_addr_decode_periphs.i_addr_decode_dync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+      230 wire bits
+        8 public wires
+      230 public wire bits
+        8 ports
+      230 port bits
+        2 cells
+        1   $and_1
+        1   $not_1
+
+=== apb_uart$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      302 wires
+      529 wire bits
+      133 public wires
+      317 public wire bits
+       21 ports
+       85 port bits
+      247 cells
+        1   $add_6
+        1   $add_7
+       26   $adff_1
+        1   $adff_2
+        2   $adffe_1
+        1   $adffe_11
+        1   $adffe_2
+        1   $adffe_4
+        2   $adffe_6
+        1   $adffe_7
+        5   $adffe_8
+        5   $and_1
+        6   $eq_2
+        8   $eq_3
+       67   $logic_and_1
+        2   $logic_not_2
+        2   $logic_not_3
+       21   $mux_1
+        1   $mux_6
+        1   $mux_7
+        2   $mux_8
+       27   $not_1
+       53   $or_1
+        1   $pmux_1_2
+        1   $pmux_2_3
+        1   $pmux_8_7
+        2   $reduce_and_2
+        1   $reduce_bool_2
+        2   $reduce_bool_3
+        1   $reduce_bool_7
+        1   $reduce_or_2
+       25 submodules
+        1   slib_clock_div$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG2
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BIDET
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_CTS
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DCD
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DSR
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_RI
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_FEDET
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC_THRE_ED
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_PEDET
+        1   slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RCLK
+        1   slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RXFF
+        1   slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TXFF
+        1   slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_CTS
+        1   slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DCD
+        1   slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DSR
+        1   slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_RI
+        1   slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_CTS
+        1   slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DCD
+        1   slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DSR
+        1   slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_RI
+        1   slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_SIN
+        1   uart_baudgen$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG16
+        1   uart_interrupt$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC
+        1   uart_receiver$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX
+        1   uart_transmitter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TX
+
+=== cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       29 wires
+      149 wire bits
+       25 public wires
+      145 public wire bits
+       14 ports
+       94 port bits
+       10 cells
+        4   $adff_1
+        4   $and_1
+        2   $logic_not_1
+        3 submodules
+        1   cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst
+        1   cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src
+        1   cdc_reset_ctrlr$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr
+
+=== cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       29 wires
+      128 wire bits
+       25 public wires
+      124 public wire bits
+       14 ports
+       80 port bits
+       10 cells
+        4   $adff_1
+        4   $and_1
+        2   $logic_not_1
+        3 submodules
+        1   cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst
+        1   cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src
+        1   cdc_reset_ctrlr$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr
+
+=== cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+       98 wire bits
+       12 public wires
+       92 public wire bits
+        9 ports
+       89 port bits
+       13 cells
+        1   $adff_1
+        1   $adffe_1
+        1   $dffe_2
+        1   $dffe_32
+        1   $dffe_7
+        2   $logic_and_1
+        1   $logic_not_1
+        1   $mux_1
+        2   $ne_1
+        1   $not_1
+        1   $reduce_bool_2
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst.i_sync
+
+=== cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+       84 wire bits
+       12 public wires
+       78 public wire bits
+        9 ports
+       75 port bits
+       12 cells
+        1   $adff_1
+        1   $adffe_1
+        1   $dffe_2
+        1   $dffe_32
+        2   $logic_and_1
+        1   $logic_not_1
+        1   $mux_1
+        2   $ne_1
+        1   $not_1
+        1   $reduce_bool_2
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst.i_sync
+
+=== cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+       96 wire bits
+       11 public wires
+       91 public wire bits
+        9 ports
+       89 port bits
+       11 cells
+        1   $adffe_1
+        1   $dffe_2
+        1   $dffe_32
+        1   $dffe_7
+        1   $eq_1
+        1   $logic_and_1
+        1   $mux_1
+        2   $not_1
+        1   $reduce_and_2
+        1   $reduce_bool_2
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src.i_sync
+
+=== cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+       82 wire bits
+       11 public wires
+       77 public wire bits
+        9 ports
+       75 port bits
+       10 cells
+        1   $adffe_1
+        1   $dffe_2
+        1   $dffe_32
+        1   $eq_1
+        1   $logic_and_1
+        1   $mux_1
+        2   $not_1
+        1   $reduce_and_2
+        1   $reduce_bool_2
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src.i_sync
+
+=== cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       13 cells
+        1   $adff_1
+        1   $adffe_2
+        2   $eq_2
+        1   $logic_not_2
+        1   $mux_2
+        3   $ne_2
+        2   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync
+
+=== cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       13 cells
+        1   $adff_1
+        1   $adffe_2
+        2   $eq_2
+        1   $logic_not_2
+        1   $mux_2
+        3   $ne_2
+        2   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync
+
+=== cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       13 cells
+        1   $adff_1
+        1   $adffe_2
+        2   $eq_2
+        1   $logic_not_2
+        1   $mux_2
+        3   $ne_2
+        2   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync
+
+=== cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       13 cells
+        1   $adff_1
+        1   $adffe_2
+        2   $eq_2
+        1   $logic_not_2
+        1   $mux_2
+        3   $ne_2
+        2   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync
+
+=== cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       15 cells
+        1   $adff_1
+        2   $adffe_2
+        1   $and_1
+        2   $eq_2
+        1   $logic_not_2
+        3   $ne_2
+        1   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync
+
+=== cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       15 cells
+        1   $adff_1
+        2   $adffe_2
+        1   $and_1
+        2   $eq_2
+        1   $logic_not_2
+        3   $ne_2
+        1   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync
+
+=== cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       15 cells
+        1   $adff_1
+        2   $adffe_2
+        1   $and_1
+        2   $eq_2
+        1   $logic_not_2
+        3   $ne_2
+        1   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync
+
+=== cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+       25 wire bits
+       12 public wires
+       16 public wire bits
+        8 ports
+       10 port bits
+       15 cells
+        1   $adff_1
+        2   $adffe_2
+        1   $and_1
+        2   $eq_2
+        1   $logic_not_2
+        3   $ne_2
+        1   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_2
+        1   $reduce_and_2
+        1   $reduce_and_3
+        1 submodules
+        1   sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync
+
+=== cdc_reset_ctrlr$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       22 wire bits
+       20 public wires
+       22 public wire bits
+       14 ports
+       14 port bits
+        2 submodules
+        1   cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a
+        1   cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b
+
+=== cdc_reset_ctrlr$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       22 wire bits
+       20 public wires
+       22 public wire bits
+       14 ports
+       14 port bits
+        2 submodules
+        1   cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a
+        1   cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b
+
+=== cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       70 wires
+       90 wire bits
+       26 public wires
+       37 public wire bits
+       13 ports
+       15 port bits
+       56 cells
+        1   $adffe_2
+        1   $adffe_4
+        1   $and_1
+        6   $eq_2
+        8   $eq_4
+        3   $logic_and_1
+        2   $logic_not_2
+        1   $logic_not_4
+        2   $logic_or_1
+        2   $mux_1
+        2   $mux_2
+        1   $mux_3
+        7   $ne_2
+        2   $ne_4
+        2   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_3
+        1   $pmux_4_6
+        1   $reduce_and_9
+        3   $reduce_or_2
+        6   $reduce_or_3
+        1   $reduce_or_6
+        1   $reduce_or_8
+        2 submodules
+        1   cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst
+        1   cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src
+
+=== cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       70 wires
+       90 wire bits
+       26 public wires
+       37 public wire bits
+       13 ports
+       15 port bits
+       56 cells
+        1   $adffe_2
+        1   $adffe_4
+        1   $and_1
+        6   $eq_2
+        8   $eq_4
+        3   $logic_and_1
+        2   $logic_not_2
+        1   $logic_not_4
+        2   $logic_or_1
+        2   $mux_1
+        2   $mux_2
+        1   $mux_3
+        7   $ne_2
+        2   $ne_4
+        2   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_3
+        1   $pmux_4_6
+        1   $reduce_and_9
+        3   $reduce_or_2
+        6   $reduce_or_3
+        1   $reduce_or_6
+        1   $reduce_or_8
+        2 submodules
+        1   cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst
+        1   cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src
+
+=== cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       70 wires
+       90 wire bits
+       26 public wires
+       37 public wire bits
+       13 ports
+       15 port bits
+       56 cells
+        1   $adffe_2
+        1   $adffe_4
+        1   $and_1
+        6   $eq_2
+        8   $eq_4
+        3   $logic_and_1
+        2   $logic_not_2
+        1   $logic_not_4
+        2   $logic_or_1
+        2   $mux_1
+        2   $mux_2
+        1   $mux_3
+        7   $ne_2
+        2   $ne_4
+        2   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_3
+        1   $pmux_4_6
+        1   $reduce_and_9
+        3   $reduce_or_2
+        6   $reduce_or_3
+        1   $reduce_or_6
+        1   $reduce_or_8
+        2 submodules
+        1   cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst
+        1   cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src
+
+=== cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       70 wires
+       90 wire bits
+       26 public wires
+       37 public wire bits
+       13 ports
+       15 port bits
+       56 cells
+        1   $adffe_2
+        1   $adffe_4
+        1   $and_1
+        6   $eq_2
+        8   $eq_4
+        3   $logic_and_1
+        2   $logic_not_2
+        1   $logic_not_4
+        2   $logic_or_1
+        2   $mux_1
+        2   $mux_2
+        1   $mux_3
+        7   $ne_2
+        2   $ne_4
+        2   $not_1
+        1   $pmux_1_2
+        1   $pmux_2_3
+        1   $pmux_4_6
+        1   $reduce_and_9
+        3   $reduce_or_2
+        6   $reduce_or_3
+        1   $reduce_or_6
+        1   $reduce_or_8
+        2 submodules
+        1   cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst
+        1   cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src
+
+=== core_wrap$croc_chip.i_croc_soc.i_croc.i_core_wrap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+      229 wire bits
+       25 public wires
+      229 public wire bits
+       25 ports
+      229 port bits
+        1 submodules
+        1   cve2_core$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex
+
+=== croc_chip ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       63 wires
+      156 wire bits
+       63 public wires
+      156 public wire bits
+       48 ports
+       48 port bits
+       48 cells
+        9   sg13g2_IOPadIn
+       32   sg13g2_IOPadInOut30mA
+        7   sg13g2_IOPadOut16mA
+        1 submodules
+        1   croc_soc$croc_chip.i_croc_soc
+
+=== croc_domain$croc_chip.i_croc_soc.i_croc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       70 wires
+     2663 wire bits
+       67 public wires
+     2660 public wire bits
+       22 ports
+      367 port bits
+        4 cells
+        3   $not_1
+        1   $or_1
+       18 submodules
+        1   addr_decode$croc_chip.i_croc_soc.i_croc.i_addr_decode_periphs
+        1   core_wrap$croc_chip.i_croc_soc.i_croc.i_core_wrap
+        1   dm_obi_top$croc_chip.i_croc_soc.i_croc.i_dm_top
+        1   dmi_jtag$croc_chip.i_croc_soc.i_croc.i_dmi_jtag
+        1   gpio$croc_chip.i_croc_soc.i_croc.i_gpio
+        1   obi_demux$croc_chip.i_croc_soc.i_croc.i_obi_demux
+        1   obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_periph_err
+        1   obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_xbar_err
+        1   obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram_shim
+        1   obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram_shim
+        1   obi_xbar$croc_chip.i_croc_soc.i_croc.i_main_xbar
+        1   periph_to_reg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl_translate
+        1   periph_to_reg$croc_chip.i_croc_soc.i_croc.i_uart_translate
+        1   reg_uart_wrap$croc_chip.i_croc_soc.i_croc.i_uart
+        1   soc_ctrl_reg_top$croc_chip.i_croc_soc.i_croc.i_soc_ctrl
+        1   tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram
+        1   tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram
+        1   timer_unit$croc_chip.i_croc_soc.i_croc.i_timer
+
+=== croc_soc$croc_chip.i_croc_soc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       24 wires
+      369 wire bits
+       24 public wires
+      369 public wire bits
+       16 ports
+      109 port bits
+        4 submodules
+        1   croc_domain$croc_chip.i_croc_soc.i_croc
+        1   rstgen$croc_chip.i_croc_soc.i_rstgen
+        1   sync$croc_chip.i_croc_soc.i_ext_intr_sync
+        1   user_domain$croc_chip.i_croc_soc.i_user
+
+=== cve2_alu$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i.alu_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       54 wires
+      754 wire bits
+       34 public wires
+      709 public wire bits
+       15 ports
+      369 port bits
+       61 cells
+        1   $add_34
+        1   $and_1
+        1   $and_32
+       27   $eq_7
+        1   $logic_not_32
+        1   $logic_not_7
+        1   $mux_1
+        2   $mux_32
+        1   $mux_33
+        1   $mux_5
+        3   $not_1
+        1   $not_32
+        2   $or_1
+        1   $or_32
+        1   $pmux_1_3
+        1   $pmux_32_2
+        1   $pmux_32_4
+        1   $pmux_33_2
+        1   $reduce_or_13
+        1   $reduce_or_4
+        3   $reduce_or_5
+        2   $reduce_or_6
+        1   $reduce_or_8
+        1   $sshr_33
+        1   $sub_5
+        2   $xor_1
+        1   $xor_32
+
+=== cve2_compressed_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.compressed_decoder_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       51 wires
+      430 wire bits
+        7 public wires
+       69 public wire bits
+        7 ports
+       69 port bits
+       54 cells
+        5   $eq_2
+       14   $eq_3
+        1   $eq_5
+        2   $logic_not_2
+        2   $logic_not_3
+        1   $logic_not_5
+        1   $logic_not_6
+        1   $logic_not_8
+        2   $mux_1
+        2   $mux_17
+        2   $mux_18
+        1   $mux_7
+        1   $ne_2
+        1   $not_1
+        3   $pmux_1_2
+        1   $pmux_1_3
+        1   $pmux_1_4
+        1   $pmux_29_2
+        1   $pmux_29_4
+        2   $pmux_32_3
+        1   $pmux_32_4
+        1   $pmux_32_5
+        1   $reduce_bool_5
+        3   $reduce_or_2
+        2   $reduce_or_4
+        1   $reduce_or_5
+
+=== cve2_controller$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.controller_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      243 wires
+      711 wire bits
+       94 public wires
+      272 public wire bits
+       56 ports
+      225 port bits
+      209 cells
+        1   $add_31
+        6   $adff_1
+        2   $adffe_1
+        1   $adffe_4
+       30   $and_1
+        1   $eq_2
+        9   $eq_4
+        7   $logic_and_1
+        6   $logic_not_1
+        1   $logic_not_2
+        1   $logic_not_4
+        9   $logic_or_1
+       25   $mux_1
+       10   $mux_2
+        6   $mux_3
+        1   $mux_31
+        3   $mux_32
+       19   $mux_4
+        1   $mux_5
+        1   $mux_6
+        1   $mux_7
+        8   $ne_2
+        2   $ne_4
+        9   $not_1
+       22   $or_1
+        4   $pmux_1_2
+        1   $pmux_1_3
+        2   $pmux_1_4
+        1   $pmux_2_2
+        1   $pmux_32_3
+        1   $pmux_3_3
+        1   $pmux_4_6
+        1   $pmux_4_7
+        1   $pmux_7_2
+        1   $reduce_and_3
+        2   $reduce_and_4
+        1   $reduce_bool_16
+        2   $reduce_bool_2
+        3   $reduce_or_2
+        2   $reduce_or_3
+        2   $reduce_or_4
+        1   $reduce_or_7
+
+=== cve2_core$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      145 wires
+     1598 wire bits
+      143 public wires
+     1596 public wire bits
+       30 ports
+      392 port bits
+        6 cells
+        1   $and_1
+        1   $mux_12
+        1   $not_1
+        3   $or_1
+        7 submodules
+        1   cve2_cs_registers$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i
+        1   cve2_ex_block$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i
+        1   cve2_id_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i
+        1   cve2_if_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i
+        1   cve2_load_store_unit$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.load_store_unit_i
+        1   cve2_register_file_ff$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.register_file_i
+        1   cve2_wb$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.wb_i
+
+=== cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.mcycle_counter_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+      363 wire bits
+       12 public wires
+      358 public wire bits
+        8 ports
+      165 port bits
+       11 cells
+        1   $add_64
+        2   $adffe_32
+        2   $mux_64
+        2   $ne_2
+        1   $or_1
+        2   $reduce_and_2
+        1   $reduce_bool_2
+
+=== cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.minstret_counter_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+      299 wire bits
+       11 public wires
+      294 public wire bits
+        8 ports
+      165 port bits
+       11 cells
+        1   $add_64
+        2   $adffe_32
+        2   $mux_64
+        2   $ne_2
+        1   $or_1
+        2   $reduce_and_2
+        1   $reduce_bool_2
+
+=== cve2_cs_registers$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      251 wires
+     6341 wire bits
+      106 public wires
+     3228 public wire bits
+       56 ports
+      581 port bits
+      280 cells
+        2   $adffe_2
+       24   $and_1
+        1   $and_19
+        1   $and_32
+      141   $eq_12
+        4   $eq_2
+        1   $eq_32
+        2   $eq_5
+        1   $gt_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $logic_not_32
+        1   $logic_not_5
+       15   $mux_1
+        9   $mux_2
+        1   $mux_24
+        2   $mux_29
+        7   $mux_3
+        9   $mux_32
+        2   $mux_4
+        2   $mux_6
+        6   $mux_64
+        3   $mux_7
+        3   $ne_2
+        5   $not_1
+        1   $not_32
+        1   $not_5
+        8   $or_1
+        1   $or_32
+        4   $pmux_1_2
+        1   $pmux_2_2
+        2   $pmux_32_2
+        1   $pmux_32_23
+        1   $pmux_4_2
+        1   $pmux_7_2
+        2   $reduce_bool_2
+        1   $reduce_bool_20
+        2   $reduce_bool_3
+        1   $reduce_or_137
+        1   $reduce_or_19
+        1   $reduce_or_2
+        1   $reduce_or_29
+        2   $reduce_or_31
+        1   $reduce_or_4
+       19 submodules
+        1   cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.mcycle_counter_i
+        1   cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.minstret_counter_i
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_control_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_value_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.u_tselect_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dcsr_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_depc_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch0_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch1_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mcause_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mepc_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mie_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mscratch_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_cause_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_epc_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstatus_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtval_csr
+        1   cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtvec_csr
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_control_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+        6 wire bits
+        6 public wires
+        6 public wire bits
+        6 ports
+        6 port bits
+        1 cells
+        1   $adffe_1
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_value_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.u_tselect_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+        6 wire bits
+        6 public wires
+        6 public wire bits
+        6 ports
+        6 port bits
+        1 cells
+        1   $adffe_1
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dcsr_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_depc_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch0_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch1_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mcause_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       18 wire bits
+        6 public wires
+       18 public wire bits
+        6 ports
+       18 port bits
+        1 cells
+        1   $adffe_7
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mepc_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mie_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       42 wire bits
+        6 public wires
+       42 public wire bits
+        6 ports
+       42 port bits
+        1 cells
+        1   $adffe_19
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mscratch_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_cause_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       18 wire bits
+        6 public wires
+       18 public wire bits
+        6 ports
+       18 port bits
+        1 cells
+        1   $adffe_7
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       10 wire bits
+        6 public wires
+       10 public wire bits
+        6 ports
+       10 port bits
+        1 cells
+        1   $adffe_3
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_epc_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstatus_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       16 wire bits
+        6 public wires
+       16 public wire bits
+        6 ports
+       16 port bits
+        1 cells
+        1   $adffe_6
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtval_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtvec_csr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+       68 wire bits
+        6 public wires
+       68 public wire bits
+        6 ports
+       68 port bits
+        1 cells
+        1   $adffe_32
+
+=== cve2_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.decoder_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      200 wires
+      544 wire bits
+       47 public wires
+      321 public wire bits
+       46 ports
+      319 port bits
+      192 cells
+       13   $and_1
+       32   $eq_10
+        4   $eq_12
+        5   $eq_2
+       13   $eq_3
+        2   $eq_5
+       22   $eq_7
+        1   $logic_and_1
+        2   $logic_not_10
+        1   $logic_not_12
+        2   $logic_not_2
+        2   $logic_not_3
+        3   $logic_not_5
+        2   $logic_or_1
+       14   $mux_1
+        9   $mux_2
+        1   $mux_5
+        1   $mux_6
+       12   $not_1
+        4   $or_1
+        5   $pmux_1_2
+        2   $pmux_1_3
+        1   $pmux_1_9
+        3   $pmux_2_2
+        2   $pmux_2_3
+        1   $pmux_2_5
+        1   $pmux_3_6
+        1   $pmux_5_6
+        1   $pmux_5_7
+        1   $pmux_5_9
+        1   $pmux_6_5
+        1   $reduce_bool_3
+        2   $reduce_bool_5
+        1   $reduce_or_10
+       11   $reduce_or_2
+        6   $reduce_or_3
+        2   $reduce_or_4
+        1   $reduce_or_5
+        3   $reduce_or_6
+        1   $reduce_or_9
+
+=== cve2_ex_block$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      482 wire bits
+       25 public wires
+      481 public wire bits
+       22 ports
+      382 port bits
+        2 cells
+        1   $not_1
+        1   $reduce_or_2
+        1 submodules
+        1   cve2_alu$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i.alu_i
+
+=== cve2_fetch_fifo$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i.fifo_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       68 wires
+      551 wire bits
+       39 public wires
+      522 public wire bits
+       14 ports
+      139 port bits
+       74 cells
+        1   $add_31
+        1   $adff_3
+        3   $adffe_1
+        1   $adffe_31
+        3   $adffe_32
+       23   $and_1
+       12   $mux_1
+        1   $mux_16
+        1   $mux_31
+        4   $mux_32
+        2   $ne_2
+       10   $not_1
+       12   $or_1
+
+=== cve2_id_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      232 wires
+     1155 wire bits
+      146 public wires
+     1067 public wire bits
+       93 ports
+      760 port bits
+      130 cells
+        2   $adff_1
+        1   $adffe_1
+        2   $adffe_34
+       43   $and_1
+        7   $eq_12
+        5   $eq_2
+        5   $eq_3
+        1   $eq_7
+        2   $logic_and_1
+        1   $logic_not_3
+        7   $logic_or_1
+       16   $mux_1
+        2   $mux_2
+        1   $mux_3
+        3   $mux_32
+       16   $not_1
+       10   $or_1
+        1   $pmux_1_2
+        1   $pmux_1_3
+        1   $pmux_32_3
+        1   $pmux_32_6
+        1   $reduce_bool_2
+        1   $reduce_or_3
+        2 submodules
+        1   cve2_controller$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.controller_i
+        1   cve2_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.decoder_i
+
+=== cve2_if_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       68 wires
+      557 wire bits
+       49 public wires
+      538 public wire bits
+       35 ports
+      400 port bits
+       36 cells
+        2   $adff_1
+        4   $adffe_1
+        1   $adffe_16
+        2   $adffe_32
+        8   $and_1
+        3   $eq_2
+        4   $eq_3
+        1   $logic_not_3
+        5   $not_1
+        4   $or_1
+        1   $pmux_30_3
+        1   $pmux_32_4
+        2 submodules
+        1   cve2_compressed_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.compressed_decoder_i
+        1   cve2_prefetch_buffer$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i
+
+=== cve2_load_store_unit$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.load_store_unit_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      128 wires
+      652 wire bits
+       50 public wires
+      424 public wire bits
+       28 ports
+      249 port bits
+      115 cells
+        5   $adffe_1
+        2   $adffe_2
+        1   $adffe_24
+        1   $adffe_3
+        1   $adffe_32
+       25   $and_1
+       12   $eq_2
+        4   $eq_3
+        2   $logic_and_1
+        1   $logic_not_2
+        1   $logic_not_3
+        3   $logic_or_1
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        6   $ne_2
+        1   $ne_3
+        8   $not_1
+        5   $or_1
+        1   $pmux_17_3
+        4   $pmux_1_2
+        1   $pmux_1_3
+        1   $pmux_1_5
+        1   $pmux_32_2
+        2   $pmux_32_3
+        3   $pmux_3_3
+        1   $pmux_4_2
+        2   $pmux_4_3
+        1   $pmux_9_3
+        1   $reduce_and_3
+        1   $reduce_and_4
+        2   $reduce_and_5
+        1   $reduce_bool_2
+        2   $reduce_bool_3
+        1   $reduce_bool_4
+        4   $reduce_or_2
+        1   $reduce_or_3
+
+=== cve2_prefetch_buffer$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       60 wires
+      409 wire bits
+       38 public wires
+      324 public wire bits
+       18 ports
+      173 port bits
+       46 cells
+        1   $add_30
+        2   $adff_1
+        2   $adff_2
+        1   $adffe_2
+        1   $adffe_30
+        1   $adffe_32
+       13   $and_1
+        1   $logic_not_1
+        2   $mux_2
+        3   $mux_32
+        4   $not_1
+       11   $or_1
+        1   $or_2
+        2   $reduce_and_2
+        1   $reduce_or_2
+        1 submodules
+        1   cve2_fetch_fifo$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i.fifo_i
+
+=== cve2_register_file_ff$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.register_file_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       51 wires
+     3121 wire bits
+       12 public wires
+     1170 public wire bits
+       10 ports
+      115 port bits
+      155 cells
+       31   $adffe_32
+       31   $and_1
+       31   $eq_5
+       62   $mux_32
+
+=== cve2_wb$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.wb_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+      185 wire bits
+       17 public wires
+      118 public wire bits
+       17 ports
+      118 port bits
+        9 cells
+        4   $and_1
+        2   $and_32
+        1   $not_1
+        1   $or_32
+        1   $reduce_or_2
+
+=== debug_rom$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem.gen_rom_snd_scratch.i_debug_rom ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       12 wires
+     1470 wire bits
+        6 public wires
+      136 public wire bits
+        5 ports
+      131 port bits
+       14 cells
+        1   $adffe_5
+        1   $lt_5
+        1   $mux_10
+        1   $mux_11
+        2   $mux_2
+        1   $mux_26
+        1   $mux_34
+        1   $mux_43
+        1   $mux_48
+        1   $mux_49
+        1   $mux_6
+        1   $mux_7
+        1   $mux_9
+
+=== delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== delta_counter$croc_chip.i_croc_soc.i_croc.i_obi_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== delta_counter$croc_chip.i_croc_soc.i_user.i_obi_demux.i_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       23 wire bits
+       12 public wires
+       14 public wire bits
+       10 ports
+       10 port bits
+        7 cells
+        1   $adffe_2
+        3   $mux_2
+        1   $neg_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== dm_csrs$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      214 wires
+     3308 wire bits
+       68 public wires
+     1514 public wire bits
+       46 ports
+      742 port bits
+      215 cells
+        6   $adff_1
+        1   $adff_3
+        1   $adff_64
+        6   $adffe_1
+        1   $adffe_2
+        1   $adffe_24
+        2   $adffe_3
+       12   $adffe_32
+        1   $adffe_6
+        2   $adffe_8
+       12   $and_1
+        1   $and_3
+        2   $bwmux
+        2   $eq_2
+        7   $eq_3
+       16   $eq_7
+        2   $le_7
+        7   $logic_and_1
+        1   $logic_not_1
+        3   $logic_not_3
+        1   $logic_or_1
+       27   $mux_1
+        1   $mux_10
+        1   $mux_18
+        2   $mux_20
+        1   $mux_256
+        1   $mux_27
+       12   $mux_3
+       17   $mux_32
+        1   $mux_33
+        6   $mux_64
+        8   $ne_2
+       11   $ne_3
+        7   $not_1
+        1   $not_3
+        5   $or_1
+        4   $pmux_1_2
+        1   $pmux_1_3
+        1   $pmux_32_14
+        1   $pmux_3_2
+        2   $reduce_and_2
+        7   $reduce_and_3
+        1   $reduce_and_4
+        1   $reduce_or_10
+        3   $reduce_or_2
+        1   $reduce_or_3
+        3   $reduce_or_4
+        1   $reduce_or_5
+        1   $sub_2
+        1 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs.i_fifo
+
+=== dm_mem$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      173 wires
+     3603 wire bits
+       41 public wires
+     1070 public wire bits
+       25 ports
+      554 port bits
+      163 cells
+        3   $adff_1
+        1   $adffe_1
+        1   $adffe_2
+        1   $adffe_64
+        9   $and_1
+        1   $and_4
+        1   $eq_11
+        5   $eq_12
+        3   $eq_2
+        1   $eq_5
+        3   $ge_12
+        1   $ge_3
+        4   $le_12
+       18   $logic_and_1
+        7   $logic_not_1
+        1   $logic_not_2
+        1   $logic_not_32
+        1   $logic_not_8
+        1   $logic_not_9
+        1   $logic_or_1
+        1   $lt_3
+       20   $mux_1
+        2   $mux_11
+        2   $mux_17
+       12   $mux_2
+        2   $mux_28
+        1   $mux_3
+        3   $mux_30
+        3   $mux_32
+        1   $mux_4
+        1   $mux_44
+        1   $mux_48
+        1   $mux_49
+        1   $mux_5
+        2   $mux_54
+        1   $mux_6
+        7   $mux_64
+        8   $mux_8
+        4   $ne_3
+        5   $not_1
+        4   $or_1
+        1   $pmux_2_2
+        1   $pmux_64_4
+        1   $reduce_and_3
+        2   $reduce_and_4
+        3   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $reduce_bool_5
+        1   $reduce_bool_6
+        2   $reduce_or_2
+        1   $reduce_or_3
+        1   $sub_2
+        1   $sub_3
+        1   $sub_6
+        1 submodules
+        1   debug_rom$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem.gen_rom_snd_scratch.i_debug_rom
+
+=== dm_obi_top$croc_chip.i_croc_soc.i_croc.i_dm_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+      335 wire bits
+       35 public wires
+      335 public wire bits
+       35 ports
+      335 port bits
+        2 cells
+        1   $adff_1
+        1   $adffe_3
+        1 submodules
+        1   dm_top$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top
+
+=== dm_sba$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_sba ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       79 wires
+      526 wire bits
+       35 public wires
+      329 public wire bits
+       28 ports
+      252 port bits
+       63 cells
+        1   $add_32
+        1   $adffe_3
+        4   $and_1
+        1   $and_2
+        1   $and_32
+        1   $and_4
+        3   $eq_2
+        7   $eq_3
+        1   $gt_3
+        4   $logic_and_1
+        1   $logic_not_2
+        2   $logic_not_3
+        2   $mux_1
+        5   $mux_2
+        4   $mux_3
+        1   $mux_32
+        1   $mux_4
+        3   $ne_4
+        1   $ne_6
+        1   $neg_33
+        1   $not_32
+        3   $or_1
+        1   $pmux_3_3
+        1   $pmux_4_3
+        1   $reduce_and_4
+        1   $reduce_bool_3
+        3   $reduce_or_2
+        1   $reduce_or_32
+        1   $shift_33
+        1   $shiftx_33
+        3   $shl_32
+        1   $shr_32
+
+=== dm_top$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       63 wires
+      951 wire bits
+       63 public wires
+      951 public wire bits
+       33 ports
+      360 port bits
+        3 submodules
+        1   dm_csrs$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs
+        1   dm_mem$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem
+        1   dm_sba$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_sba
+
+=== dmi_cdc$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       23 wires
+      169 wire bits
+       21 public wires
+      167 public wire bits
+       18 ports
+      164 port bits
+        5 cells
+        2   $adff_1
+        1   $logic_and_1
+        1   $logic_not_1
+        1   $not_1
+        2 submodules
+        1   cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req
+        1   cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp
+
+=== dmi_jtag$croc_chip.i_croc_soc.i_croc.i_dmi_jtag ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      106 wires
+      875 wire bits
+       43 public wires
+      411 public wire bits
+       16 ports
+       89 port bits
+       86 cells
+        3   $adff_1
+        1   $adff_14
+        1   $adff_2
+        1   $adff_3
+        1   $adff_4
+        1   $adff_41
+        1   $adff_6
+        1   $adffe_2
+        1   $adffe_3
+        1   $adffe_32
+        1   $adffe_7
+        4   $and_1
+        5   $eq_2
+        4   $eq_3
+       11   $logic_and_1
+        1   $logic_not_1
+        2   $logic_not_2
+        1   $logic_not_3
+        2   $logic_or_1
+        2   $mux_1
+        3   $mux_2
+        1   $mux_3
+        6   $mux_32
+        7   $mux_41
+        1   $mux_7
+        4   $ne_3
+        1   $ne_4
+        2   $not_1
+        2   $or_1
+        1   $pmux_32_3
+        1   $pmux_3_3
+        1   $reduce_and_2
+        1   $reduce_and_3
+        1   $reduce_and_5
+        3   $reduce_bool_2
+        2   $reduce_bool_3
+        1   $reduce_bool_4
+        1   $reduce_bool_5
+        2   $reduce_or_2
+        2 submodules
+        1   dmi_cdc$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc
+        1   dmi_jtag_tap$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap
+
+=== dmi_jtag_tap$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       62 wires
+      275 wire bits
+       34 public wires
+      118 public wire bits
+       17 ports
+       17 port bits
+       51 cells
+        3   $adff_1
+        1   $adff_32
+        1   $adff_4
+        2   $adffe_5
+        1   $and_1
+       15   $eq_4
+        3   $eq_5
+        1   $logic_not_4
+        5   $mux_1
+        1   $mux_2
+        5   $mux_32
+        3   $mux_5
+        1   $not_1
+        1   $or_1
+        1   $pmux_1_3
+        1   $pmux_4_11
+        1   $reduce_bool_2
+        1   $reduce_bool_3
+        2   $reduce_or_2
+        2   $reduce_or_3
+        2 submodules
+        1   tc_clk_inverter$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_tck_inv
+        1   tc_clk_mux2$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_dft_tck_mux
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+      307 wire bits
+       19 public wires
+      221 public wire bits
+       11 ports
+       77 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        1   $adffe_2
+        2   $adffe_34
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        1   $mux_2
+        1   $mux_34
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.gen_no_id_assign.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       51 wire bits
+       19 public wires
+       29 public wire bits
+       11 ports
+       13 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        3   $adffe_2
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        2   $mux_2
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.gen_no_id_assign.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       51 wire bits
+       19 public wires
+       29 public wire bits
+       11 ports
+       13 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        3   $adffe_2
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        2   $mux_2
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.gen_no_id_assign.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       51 wire bits
+       19 public wires
+       29 public wire bits
+       11 ports
+       13 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        3   $adffe_2
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        2   $mux_2
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.gen_no_id_assign.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       51 wire bits
+       19 public wires
+       29 public wire bits
+       11 ports
+       13 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        3   $adffe_2
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        2   $mux_2
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.gen_no_id_assign.i_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       51 wire bits
+       19 public wires
+       29 public wire bits
+       11 ports
+       13 port bits
+       29 cells
+        2   $add_1
+        2   $adffe_1
+        3   $adffe_2
+        1   $bwmux
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        2   $mux_2
+        1   $ne_2
+        4   $not_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_periph_err.i_id_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+       33 wire bits
+       13 public wires
+       19 public wire bits
+       11 ports
+       15 port bits
+       17 cells
+        1   $adffe_2
+        1   $adffe_3
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        1   $mux_2
+        1   $ne_2
+        3   $not_1
+        1   $reduce_and_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_croc.i_xbar_err.i_id_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+       33 wire bits
+       13 public wires
+       19 public wire bits
+       11 ports
+       15 port bits
+       17 cells
+        1   $adffe_2
+        1   $adffe_3
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        1   $mux_2
+        1   $ne_2
+        3   $not_1
+        1   $reduce_and_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== fifo_v3$croc_chip.i_croc_soc.i_user.i_user_err.i_id_fifo ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+       33 wire bits
+       13 public wires
+       19 public wire bits
+       11 ports
+       15 port bits
+       17 cells
+        1   $adffe_2
+        1   $adffe_3
+        1   $eq_2
+        5   $logic_and_1
+        1   $logic_not_2
+        1   $mux_2
+        1   $ne_2
+        3   $not_1
+        1   $reduce_and_2
+        1   $reduce_bool_3
+        1   $sub_2
+
+=== gpio$croc_chip.i_croc_soc.i_croc.i_gpio ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      427 wires
+     1106 wire bits
+      205 public wires
+      884 public wire bits
+        9 ports
+      244 port bits
+      543 cells
+       32   $adff_1
+      288   $and_1
+       32   $mux_1
+       32   $mux_2
+      128   $not_1
+       31   $or_1
+       33 submodules
+        1   gpio_reg_top$croc_chip.i_croc_soc.i_croc.i_gpio.i_reg_file
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[0].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[10].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[11].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[12].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[13].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[14].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[15].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[16].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[17].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[18].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[19].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[1].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[20].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[21].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[22].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[23].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[24].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[25].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[26].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[27].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[28].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[29].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[2].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[30].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[31].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[3].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[4].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[5].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[6].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[7].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[8].i_sync
+        1   sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[9].i_sync
+
+=== gpio_reg_top$croc_chip.i_croc_soc.i_croc.i_gpio.i_reg_file ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       61 wires
+     1919 wire bits
+       21 public wires
+     1383 public wire bits
+        6 ports
+      499 port bits
+      156 cells
+        4   $adff_1
+        1   $adff_10
+        3   $adff_32
+        4   $adffe_32
+       35   $and_1
+        6   $and_32
+       12   $eq_10
+        2   $logic_not_10
+       66   $mux_1
+        7   $mux_32
+        3   $not_1
+        1   $not_4
+        5   $or_32
+        1   $pmux_32_8
+        4   $reduce_and_2
+        1   $reduce_or_6
+        1   $reduce_or_8
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        3 ports
+        7 port bits
+        7 cells
+        1   $mux_2
+        3   $not_1
+        3   $or_1
+
+=== obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     2812 wire bits
+       11 public wires
+      665 public wire bits
+        7 ports
+      659 port bits
+       29 cells
+        1   $adffe_3
+        1   $and_5
+        1   $bwmux
+        5   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        2   $logic_or_1
+        4   $mux_1
+        4   $mux_2
+        2   $mux_360
+        4   $mux_37
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux.i_counter
+
+=== obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     2812 wire bits
+       11 public wires
+      665 public wire bits
+        7 ports
+      659 port bits
+       29 cells
+        1   $adffe_3
+        1   $and_5
+        1   $bwmux
+        5   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        2   $logic_or_1
+        4   $mux_1
+        4   $mux_2
+        2   $mux_360
+        4   $mux_37
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux.i_counter
+
+=== obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     2812 wire bits
+       11 public wires
+      665 public wire bits
+        7 ports
+      659 port bits
+       29 cells
+        1   $adffe_3
+        1   $and_5
+        1   $bwmux
+        5   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        2   $logic_or_1
+        4   $mux_1
+        4   $mux_2
+        2   $mux_360
+        4   $mux_37
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux.i_counter
+
+=== obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     2812 wire bits
+       11 public wires
+      665 public wire bits
+        7 ports
+      659 port bits
+       29 cells
+        1   $adffe_3
+        1   $and_5
+        1   $bwmux
+        5   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        2   $logic_or_1
+        4   $mux_1
+        4   $mux_2
+        2   $mux_360
+        4   $mux_37
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux.i_counter
+
+=== obi_demux$croc_chip.i_croc_soc.i_croc.i_obi_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     3313 wire bits
+       11 public wires
+      802 public wire bits
+        7 ports
+      796 port bits
+       33 cells
+        1   $adffe_3
+        1   $and_6
+        1   $bwmux
+        6   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        2   $logic_or_1
+        5   $mux_1
+        5   $mux_2
+        5   $mux_39
+        2   $mux_444
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_croc.i_obi_demux.i_counter
+
+=== obi_demux$croc_chip.i_croc_soc.i_user.i_obi_demux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+      464 wire bits
+       11 public wires
+      235 public wire bits
+        7 ports
+      230 port bits
+       13 cells
+        1   $adffe_2
+        1   $and_1
+        1   $bwmux
+        1   $eq_2
+        2   $logic_and_1
+        1   $logic_not_2
+        2   $logic_or_1
+        2   $mux_74
+        1   $not_1
+        1   $xor_1
+        1 submodules
+        1   delta_counter$croc_chip.i_croc_soc.i_user.i_obi_demux.i_counter
+
+=== obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_periph_err ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       10 wires
+      123 wire bits
+        9 public wires
+      122 public wire bits
+        5 ports
+      116 port bits
+        3 cells
+        1   $logic_and_1
+        2   $not_1
+        1 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_periph_err.i_id_fifo
+
+=== obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_xbar_err ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       10 wires
+      123 wire bits
+        9 public wires
+      122 public wire bits
+        5 ports
+      116 port bits
+        3 cells
+        1   $logic_and_1
+        2   $not_1
+        1 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_xbar_err.i_id_fifo
+
+=== obi_err_sbr$croc_chip.i_croc_soc.i_user.i_user_err ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       10 wires
+      123 wire bits
+        9 public wires
+      122 public wire bits
+        5 ports
+      116 port bits
+        3 cells
+        1   $logic_and_1
+        2   $not_1
+        1 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_user.i_user_err.i_id_fifo
+
+=== obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+     1340 wire bits
+       15 public wires
+      777 public wire bits
+        7 ports
+      552 port bits
+       13 cells
+        1   $and_128
+        1   $and_4
+        3   $bwmux
+        3   $eq_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $not_1
+        2 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.gen_no_id_assign.i_fifo
+        1   rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb
+
+=== obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+     1340 wire bits
+       15 public wires
+      777 public wire bits
+        7 ports
+      552 port bits
+       13 cells
+        1   $and_128
+        1   $and_4
+        3   $bwmux
+        3   $eq_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $not_1
+        2 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.gen_no_id_assign.i_fifo
+        1   rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb
+
+=== obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+     1340 wire bits
+       15 public wires
+      777 public wire bits
+        7 ports
+      552 port bits
+       13 cells
+        1   $and_128
+        1   $and_4
+        3   $bwmux
+        3   $eq_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $not_1
+        2 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.gen_no_id_assign.i_fifo
+        1   rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb
+
+=== obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+     1340 wire bits
+       15 public wires
+      777 public wire bits
+        7 ports
+      552 port bits
+       13 cells
+        1   $and_128
+        1   $and_4
+        3   $bwmux
+        3   $eq_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $not_1
+        2 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.gen_no_id_assign.i_fifo
+        1   rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb
+
+=== obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+     1340 wire bits
+       15 public wires
+      777 public wire bits
+        7 ports
+      552 port bits
+       13 cells
+        1   $and_128
+        1   $and_4
+        3   $bwmux
+        3   $eq_2
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $not_1
+        2 submodules
+        1   fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.gen_no_id_assign.i_fifo
+        1   rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb
+
+=== obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram_shim ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      223 wire bits
+       14 public wires
+      223 public wire bits
+       11 ports
+      218 port bits
+        3 cells
+        1   $adff_1
+        1   $adff_3
+        1   $and_1
+
+=== obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram_shim ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      223 wire bits
+       14 public wires
+      223 public wire bits
+       11 ports
+      218 port bits
+        3 cells
+        1   $adff_1
+        1   $adff_3
+        1   $and_1
+
+=== obi_xbar$croc_chip.i_croc_soc.i_croc.i_main_xbar ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+     3596 wire bits
+       13 public wires
+     3596 public wire bits
+       10 ports
+     1404 port bits
+       13 submodules
+        1   addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_addr_decode
+        1   addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_addr_decode
+        1   addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_addr_decode
+        1   addr_decode$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_addr_decode
+        1   obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux
+        1   obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux
+        1   obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux
+        1   obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux
+        1   obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux
+        1   obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux
+        1   obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux
+        1   obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux
+        1   obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux
+
+=== periph_to_reg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl_translate ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+      217 wire bits
+       15 public wires
+      217 public wire bits
+       15 ports
+      217 port bits
+        6 cells
+        2   $adff_1
+        1   $adff_3
+        1   $adff_32
+        1   $and_1
+        1   $not_1
+
+=== periph_to_reg$croc_chip.i_croc_soc.i_croc.i_uart_translate ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+      217 wire bits
+       15 public wires
+      217 public wire bits
+       15 ports
+      217 port bits
+        6 cells
+        2   $adff_1
+        1   $adff_3
+        1   $adff_32
+        1   $and_1
+        1   $not_1
+
+=== prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+      166 wire bits
+       11 public wires
+      166 public wire bits
+        9 ports
+      133 port bits
+        2 cells
+        1   $adff_1
+        1   $adffe_32
+        1 submodules
+        1   prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr.wr_en_data_arb
+
+=== prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+       11 wire bits
+       11 public wires
+       11 public wire bits
+        9 ports
+        9 port bits
+        2 cells
+        1   $adff_1
+        1   $adffe_1
+        1 submodules
+        1   prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode.wr_en_data_arb
+
+=== prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+      166 wire bits
+       11 public wires
+      166 public wire bits
+        9 ports
+      133 port bits
+        2 cells
+        1   $adff_1
+        1   $adffe_32
+        1 submodules
+        1   prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus.wr_en_data_arb
+
+=== prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+       11 wire bits
+       11 public wires
+       11 public wire bits
+        9 ports
+        9 port bits
+        2 cells
+        1   $adff_1
+        1   $adffe_1
+        1 submodules
+        1   prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen.wr_en_data_arb
+
+=== prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr.wr_en_data_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      131 wire bits
+        7 public wires
+      131 public wire bits
+        7 ports
+      131 port bits
+        2 cells
+        1   $mux_32
+        1   $or_1
+
+=== prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode.wr_en_data_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+        7 wire bits
+        7 public wires
+        7 public wire bits
+        7 ports
+        7 port bits
+        2 cells
+        1   $mux_1
+        1   $or_1
+
+=== prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus.wr_en_data_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      131 wire bits
+        7 public wires
+      131 public wire bits
+        7 ports
+      131 port bits
+        2 cells
+        1   $mux_32
+        1   $or_1
+
+=== prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen.wr_en_data_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+        7 wire bits
+        7 public wires
+        7 public wire bits
+        7 ports
+        7 port bits
+        2 cells
+        1   $mux_1
+        1   $or_1
+
+=== reg_to_apb$croc_chip.i_croc_soc.i_croc.i_uart.i_reg_uart_reg_to_apb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        9 wires
+      217 wire bits
+        8 public wires
+      216 public wire bits
+        6 ports
+      214 port bits
+        4 cells
+        1   $adff_1
+        1   $and_1
+        1   $mux_1
+        1   $not_1
+
+=== reg_uart_wrap$croc_chip.i_croc_soc.i_croc.i_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+      225 wire bits
+       17 public wires
+      225 public wire bits
+       15 ports
+      117 port bits
+        2 submodules
+        1   apb_uart$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart
+        1   reg_to_apb$croc_chip.i_croc_soc.i_croc.i_uart.i_reg_uart_reg_to_apb
+
+=== rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      644 wire bits
+       28 public wires
+      621 public wire bits
+       11 ports
+      372 port bits
+       47 cells
+        1   $adff_1
+        1   $adff_4
+        1   $adffe_2
+       15   $and_1
+        1   $gt_2
+        1   $le_2
+        1   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        3   $mux_71
+        7   $not_1
+        6   $or_1
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        2 submodules
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+
+=== rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      644 wire bits
+       28 public wires
+      621 public wire bits
+       11 ports
+      372 port bits
+       47 cells
+        1   $adff_1
+        1   $adff_4
+        1   $adffe_2
+       15   $and_1
+        1   $gt_2
+        1   $le_2
+        1   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        3   $mux_71
+        7   $not_1
+        6   $or_1
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        2 submodules
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+
+=== rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      644 wire bits
+       28 public wires
+      621 public wire bits
+       11 ports
+      372 port bits
+       47 cells
+        1   $adff_1
+        1   $adff_4
+        1   $adffe_2
+       15   $and_1
+        1   $gt_2
+        1   $le_2
+        1   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        3   $mux_71
+        7   $not_1
+        6   $or_1
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        2 submodules
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+
+=== rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      644 wire bits
+       28 public wires
+      621 public wire bits
+       11 ports
+      372 port bits
+       47 cells
+        1   $adff_1
+        1   $adff_4
+        1   $adffe_2
+       15   $and_1
+        1   $gt_2
+        1   $le_2
+        1   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        3   $mux_71
+        7   $not_1
+        6   $or_1
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        2 submodules
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+
+=== rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      644 wire bits
+       28 public wires
+      621 public wire bits
+       11 ports
+      372 port bits
+       47 cells
+        1   $adff_1
+        1   $adff_4
+        1   $adffe_2
+       15   $and_1
+        1   $gt_2
+        1   $le_2
+        1   $logic_and_1
+        1   $logic_not_2
+        2   $mux_1
+        3   $mux_2
+        2   $mux_4
+        3   $mux_71
+        7   $not_1
+        6   $or_1
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        2 submodules
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        1   lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+
+=== rstgen$croc_chip.i_croc_soc.i_rstgen ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        5 wire bits
+        5 public wires
+        5 public wire bits
+        5 ports
+        5 port bits
+        1 submodules
+        1   rstgen_bypass$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass
+
+=== rstgen_bypass$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+       11 wire bits
+        8 public wires
+       11 public wire bits
+        6 ports
+        6 port bits
+        1 cells
+        1   $adff_4
+        3 submodules
+        1   tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_init_no
+        1   tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_n
+        1   tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no
+
+=== slib_clock_div$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        9 wires
+       15 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+        6 cells
+        1   $add_3
+        1   $adff_1
+        1   $adffe_3
+        1   $and_1
+        1   $eq_3
+        1   $mux_3
+
+=== slib_counter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_BRC ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+       38 wire bits
+        9 public wires
+       15 public wire bits
+        9 ports
+       15 port bits
+        9 cells
+        1   $adffe_1
+        1   $adffe_4
+        1   $mux_1
+        2   $mux_5
+        1   $not_1
+        1   $reduce_bool_3
+        1   $reduce_bool_4
+        1   $sub_5
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BIDET ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_CTS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DCD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DSR ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_RI ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_FEDET ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC_THRE_ED ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_PEDET ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RCLK ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+        8 wire bits
+        6 public wires
+        6 public wire bits
+        5 ports
+        5 port bits
+        5 cells
+        1   $adff_1
+        2   $logic_and_1
+        2   $not_1
+
+=== slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RXFF ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      111 wires
+     3020 wire bits
+       13 public wires
+      753 public wire bits
+       10 ports
+       35 port bits
+      288 cells
+        2   $add_7
+        1   $adff_1
+        1   $adff_11
+       64   $adffe_11
+        1   $adffe_6
+        2   $adffe_7
+       64   $and_1
+        1   $bwmux
+       64   $eq_6
+        1   $eq_7
+        1   $ge_7
+        7   $logic_and_1
+        1   $logic_not_6
+       63   $mux_11
+        1   $mux_6
+        2   $mux_7
+        1   $ne_1
+        5   $not_1
+        2   $not_6
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_6
+
+=== slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TXFF ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      111 wires
+     2224 wire bits
+       13 public wires
+      555 public wire bits
+       10 ports
+       29 port bits
+      288 cells
+        2   $add_7
+        1   $adff_1
+        1   $adff_8
+        1   $adffe_6
+        2   $adffe_7
+       64   $adffe_8
+       64   $and_1
+        1   $bwmux
+       64   $eq_6
+        1   $eq_7
+        1   $ge_7
+        7   $logic_and_1
+        1   $logic_not_6
+        1   $mux_6
+        2   $mux_7
+       63   $mux_8
+        1   $ne_1
+        5   $not_1
+        2   $not_6
+        2   $reduce_bool_2
+        1   $reduce_bool_3
+        1   $sub_6
+
+=== slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_CTS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       22 wire bits
+        6 public wires
+        7 public wire bits
+        5 ports
+        5 port bits
+       15 cells
+        1   $add_2
+        1   $adff_1
+        1   $adffe_2
+        1   $eq_2
+        2   $logic_and_1
+        1   $logic_not_2
+        1   $mux_1
+        1   $ne_2
+        2   $not_1
+        1   $or_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+
+=== slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DCD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       22 wire bits
+        6 public wires
+        7 public wire bits
+        5 ports
+        5 port bits
+       15 cells
+        1   $add_2
+        1   $adff_1
+        1   $adffe_2
+        1   $eq_2
+        2   $logic_and_1
+        1   $logic_not_2
+        1   $mux_1
+        1   $ne_2
+        2   $not_1
+        1   $or_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+
+=== slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DSR ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       22 wire bits
+        6 public wires
+        7 public wire bits
+        5 ports
+        5 port bits
+       15 cells
+        1   $add_2
+        1   $adff_1
+        1   $adffe_2
+        1   $eq_2
+        2   $logic_and_1
+        1   $logic_not_2
+        1   $mux_1
+        1   $ne_2
+        2   $not_1
+        1   $or_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+
+=== slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_RI ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       22 wire bits
+        6 public wires
+        7 public wire bits
+        5 ports
+        5 port bits
+       15 cells
+        1   $add_2
+        1   $adff_1
+        1   $adffe_2
+        1   $eq_2
+        2   $logic_and_1
+        1   $logic_not_2
+        1   $mux_1
+        1   $ne_2
+        2   $not_1
+        1   $or_1
+        1   $reduce_and_2
+        2   $reduce_bool_2
+
+=== slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_IFSB ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       25 wire bits
+        6 public wires
+        8 public wire bits
+        5 ports
+        5 port bits
+       15 cells
+        1   $add_3
+        1   $adff_1
+        1   $adffe_3
+        1   $eq_3
+        2   $logic_and_1
+        1   $logic_not_3
+        1   $mux_1
+        1   $ne_3
+        2   $not_1
+        1   $or_1
+        1   $reduce_and_2
+        1   $reduce_bool_2
+        1   $reduce_bool_3
+
+=== slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_CTS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DCD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DSR ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_RI ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_SIN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== slib_mv_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_MVF ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       16 wires
+       28 wire bits
+        7 public wires
+       11 public wire bits
+        6 ports
+        6 port bits
+       11 cells
+        1   $add_5
+        1   $adff_1
+        1   $adffe_5
+        1   $ge_5
+        1   $logic_and_1
+        1   $mux_1
+        1   $mux_5
+        1   $ne_2
+        1   $or_1
+        1   $reduce_and_2
+        1   $reduce_bool_2
+
+=== soc_ctrl_reg_top$croc_chip.i_croc_soc.i_croc.i_soc_ctrl ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       41 wires
+      279 wire bits
+       21 public wires
+      256 public wire bits
+        7 ports
+      177 port bits
+       35 cells
+       17   $and_1
+        3   $eq_4
+        2   $logic_not_1
+        1   $logic_not_4
+        1   $logic_or_1
+        1   $not_1
+        1   $not_4
+        4   $or_1
+        1   $pmux_1_4
+        1   $pmux_31_3
+        1   $reduce_or_2
+        2   $reduce_or_4
+        4 submodules
+        1   prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr
+        1   prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode
+        1   prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus
+        1   prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_3
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_3
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_3
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src.i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_3
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[0].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[10].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[11].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[12].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[13].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[14].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[15].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[16].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[17].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[18].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[19].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[1].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[20].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[21].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[22].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[23].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[24].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[25].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[26].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[27].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[28].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[29].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[2].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[30].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[31].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[3].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[4].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[5].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[6].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[7].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[8].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[9].i_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== sync$croc_chip.i_croc_soc.i_ext_intr_sync ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        6 wire bits
+        5 public wires
+        6 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   $adff_2
+
+=== tc_clk_inverter$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_tck_inv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+        1 cells
+        1   sg13g2_inv_1
+
+=== tc_clk_mux2$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_dft_tck_mux ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   sg13g2_mux2_1
+
+=== tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_init_no ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   sg13g2_mux2_1
+
+=== tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_n ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   sg13g2_mux2_1
+
+=== tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   sg13g2_mux2_1
+
+=== tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      213 wire bits
+       11 public wires
+      210 public wire bits
+        8 ports
+       81 port bits
+       45 cells
+        1   $adffe_1
+        9   $and_1
+       32   $mux_1
+        2   $not_1
+        1   RM_IHPSG13_1P_256x64_c2_bm_bist
+
+=== tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      213 wire bits
+       11 public wires
+      210 public wire bits
+        8 ports
+       81 port bits
+       45 cells
+        1   $adffe_1
+        9   $and_1
+       32   $mux_1
+        2   $not_1
+        1   RM_IHPSG13_1P_256x64_c2_bm_bist
+
+=== timer_unit$croc_chip.i_croc_soc.i_croc.i_timer ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      147 wires
+      681 wire bits
+       53 public wires
+      432 public wire bits
+       19 ports
+      119 port bits
+      134 cells
+        6   $adff_1
+        3   $adff_3
+        1   $adff_32
+        2   $adffe_1
+        2   $adffe_28
+        2   $adffe_32
+       15   $and_1
+        1   $eq_32
+       14   $eq_6
+       22   $logic_and_1
+        2   $logic_not_6
+       27   $mux_1
+        5   $mux_32
+        8   $not_1
+       13   $or_1
+        1   $pmux_32_6
+        6   $reduce_and_2
+        4   $reduce_bool_2
+        4 submodules
+        1   timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_hi_i
+        1   timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_lo_i
+        1   timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_hi_i
+        1   timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_lo_i
+
+=== timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_hi_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      231 wire bits
+       10 public wires
+      134 public wire bits
+        9 ports
+      102 port bits
+        7 cells
+        1   $add_32
+        1   $adff_1
+        1   $adff_32
+        1   $eq_32
+        3   $mux_32
+
+=== timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_lo_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+      231 wire bits
+       10 public wires
+      134 public wire bits
+        9 ports
+      102 port bits
+        7 cells
+        1   $add_32
+        1   $adff_1
+        1   $adff_32
+        1   $eq_32
+        3   $mux_32
+
+=== timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_hi_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+      232 wire bits
+       10 public wires
+      134 public wire bits
+        9 ports
+      102 port bits
+        8 cells
+        1   $add_32
+        1   $adff_1
+        1   $adff_32
+        1   $eq_32
+        1   $logic_or_1
+        3   $mux_32
+
+=== timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_lo_i ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+      232 wire bits
+       10 public wires
+      134 public wire bits
+        9 ports
+      102 port bits
+        8 cells
+        1   $add_32
+        1   $adff_1
+        1   $adff_32
+        1   $eq_32
+        1   $logic_or_1
+        3   $mux_32
+
+=== uart_baudgen$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG16 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+      119 wire bits
+        7 public wires
+       37 public wire bits
+        6 ports
+       21 port bits
+        8 cells
+        1   $adff_1
+        1   $adffe_16
+        1   $logic_not_16
+        2   $mux_16
+        1   $reduce_bool_3
+        2   $sub_16
+
+=== uart_interrupt$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       29 wires
+       57 wire bits
+       16 public wires
+       29 public wire bits
+       11 ports
+       24 port bits
+       20 cells
+        1   $adff_4
+        6   $logic_and_1
+        1   $mux_2
+        1   $mux_3
+        2   $mux_4
+        3   $not_1
+        6   $or_1
+
+=== uart_receiver$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       92 wires
+      148 wire bits
+       29 public wires
+       47 public wire bits
+       15 ports
+       23 port bits
+       85 cells
+        1   $add_4
+        3   $adff_1
+        1   $adff_3
+        1   $adffe_4
+        1   $adffe_8
+       11   $and_1
+        1   $bwmux
+        3   $eq_2
+       12   $eq_3
+        4   $eq_4
+        9   $logic_and_1
+        1   $logic_not_1
+        1   $logic_not_2
+        2   $logic_not_3
+        1   $logic_not_8
+        2   $mux_1
+        4   $mux_2
+        1   $mux_3
+        1   $mux_4
+        1   $mux_8
+        1   $ne_1
+        7   $not_1
+        4   $or_1
+        1   $pmux_3_6
+        1   $reduce_bool_2
+        1   $reduce_or_2
+        9   $xor_1
+        3 submodules
+        1   slib_counter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_BRC
+        1   slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_IFSB
+        1   slib_mv_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_MVF
+
+=== uart_transmitter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TX ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       60 wires
+       85 wire bits
+       24 public wires
+       38 public wire bits
+       14 ports
+       22 port bits
+       48 cells
+        2   $adff_1
+        1   $adffe_1
+        1   $adffe_4
+        2   $eq_2
+       12   $eq_4
+        3   $logic_and_1
+        1   $logic_not_2
+        1   $logic_not_4
+        4   $mux_1
+        3   $mux_2
+        1   $mux_3
+        1   $ne_2
+        4   $not_1
+        1   $pmux_1_10
+        1   $pmux_1_3
+        1   $pmux_4_12
+        1   $reduce_and_2
+        1   $reduce_or_2
+        7   $xor_1
+
+=== user_domain$croc_chip.i_croc_soc.i_user ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+      376 wire bits
+       13 public wires
+      376 public wire bits
+       10 ports
+      262 port bits
+        3 submodules
+        1   addr_decode$croc_chip.i_croc_soc.i_user.i_addr_decode_periphs
+        1   obi_demux$croc_chip.i_croc_soc.i_user.i_obi_demux
+        1   obi_err_sbr$croc_chip.i_croc_soc.i_user.i_user_err
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     5687 croc_chip
+        4   croc_domain$croc_chip.i_croc_soc.i_croc
+       48       addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_addr_decode_periphs.i_addr_decode_dync
+        6       cve2_core$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex
+      280         cve2_cs_registers$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i
+       11           cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.mcycle_counter_i
+       11           cve2_counter$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.minstret_counter_i
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_control_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.g_dbg_tmatch_reg[0].u_tmatch_value_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.gen_trigger_regs.u_tselect_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dcsr_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_depc_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch0_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_dscratch1_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mcause_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mepc_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mie_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mscratch_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_cause_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstack_epc_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mstatus_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtval_csr
+        1           cve2_csr$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.cs_registers_i.u_mtvec_csr
+        2         cve2_ex_block$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i
+       61           cve2_alu$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.ex_block_i.alu_i
+      130         cve2_id_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i
+      209           cve2_controller$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.controller_i
+      192           cve2_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.id_stage_i.decoder_i
+       36         cve2_if_stage$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i
+       54           cve2_compressed_decoder$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.compressed_decoder_i
+       46           cve2_prefetch_buffer$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i
+       74             cve2_fetch_fifo$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.if_stage_i.prefetch_buffer_i.fifo_i
+      115         cve2_load_store_unit$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.load_store_unit_i
+      155         cve2_register_file_ff$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.register_file_i
+        9         cve2_wb$croc_chip.i_croc_soc.i_croc.i_core_wrap.i_ibex.wb_i
+        2     dm_obi_top$croc_chip.i_croc_soc.i_croc.i_dm_top
+      215         dm_csrs$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs
+       29           fifo_v3$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_csrs.i_fifo
+      163         dm_mem$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem
+       14           debug_rom$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_mem.gen_rom_snd_scratch.i_debug_rom
+       63         dm_sba$croc_chip.i_croc_soc.i_croc.i_dm_top.i_dm_top.i_dm_sba
+       86     dmi_jtag$croc_chip.i_croc_soc.i_croc.i_dmi_jtag
+        5       dmi_cdc$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc
+       10         cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req
+       13           cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst
+        1             sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_dst.i_sync
+       11           cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src
+        1             sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_src.i_sync
+       56             cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a
+       13               cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync
+       15               cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync
+       56             cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b
+       13               cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync
+       15               cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_req.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync
+       10         cdc_2phase_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp
+       12           cdc_2phase_dst_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst
+        1             sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_dst.i_sync
+       10           cdc_2phase_src_clearable$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src
+        1             sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_src.i_sync
+       56             cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a
+       13               cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_dst.i_sync
+       15               cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_a.i_state_transition_cdc_src.i_sync
+       56             cdc_reset_ctrlr_half$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b
+       13               cdc_4phase_dst$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_dst.i_sync
+       15               cdc_4phase_src$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src
+        1                 sync$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_cdc.i_cdc_resp.i_cdc_reset_ctrlr.i_cdc_reset_ctrlr_half_b.i_state_transition_cdc_src.i_sync
+       51       dmi_jtag_tap$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap
+        1         tc_clk_inverter$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_tck_inv
+        1         tc_clk_mux2$croc_chip.i_croc_soc.i_croc.i_dmi_jtag.i_dmi_jtag_tap.i_dft_tck_mux
+      543     gpio$croc_chip.i_croc_soc.i_croc.i_gpio
+      156       gpio_reg_top$croc_chip.i_croc_soc.i_croc.i_gpio.i_reg_file
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[0].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[10].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[11].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[12].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[13].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[14].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[15].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[16].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[17].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[18].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[19].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[1].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[20].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[21].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[22].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[23].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[24].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[25].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[26].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[27].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[28].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[29].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[2].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[30].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[31].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[3].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[4].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[5].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[6].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[7].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[8].i_sync
+        1       sync$croc_chip.i_croc_soc.i_croc.i_gpio.gen_gpios[9].i_sync
+       33     obi_demux$croc_chip.i_croc_soc.i_croc.i_obi_demux
+        7       delta_counter$croc_chip.i_croc_soc.i_croc.i_obi_demux.i_counter
+        3     obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_periph_err
+       17       fifo_v3$croc_chip.i_croc_soc.i_croc.i_periph_err.i_id_fifo
+        3     obi_err_sbr$croc_chip.i_croc_soc.i_croc.i_xbar_err
+       17       fifo_v3$croc_chip.i_croc_soc.i_croc.i_xbar_err.i_id_fifo
+        3     obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram_shim
+        3     obi_sram_shim$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram_shim
+       39         addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_addr_decode.i_addr_decode_dync
+       39         addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_addr_decode.i_addr_decode_dync
+       39         addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_addr_decode.i_addr_decode_dync
+       39         addr_decode_dync$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_addr_decode.i_addr_decode_dync
+       29       obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux
+        7         delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[0].i_demux.i_counter
+       29       obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux
+        7         delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[1].i_demux.i_counter
+       29       obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux
+        7         delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[2].i_demux.i_counter
+       29       obi_demux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux
+        7         delta_counter$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_demux[3].i_demux.i_counter
+       13       obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux
+       29         fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.gen_no_id_assign.i_fifo
+       47         rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[0].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+       13       obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux
+       29         fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.gen_no_id_assign.i_fifo
+       47         rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[1].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+       13       obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux
+       29         fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.gen_no_id_assign.i_fifo
+       47         rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[2].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+       13       obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux
+       29         fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.gen_no_id_assign.i_fifo
+       47         rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[3].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+       13       obi_mux$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux
+       29         fifo_v3$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.gen_no_id_assign.i_fifo
+       47         rr_arb_tree$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_lower
+        7           lzc$croc_chip.i_croc_soc.i_croc.i_main_xbar.gen_mux[4].i_mux.i_rr_arb.gen_arbiter.gen_int_rr.gen_fair_arb.i_lzc_upper
+        6     periph_to_reg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl_translate
+        6     periph_to_reg$croc_chip.i_croc_soc.i_croc.i_uart_translate
+      247       apb_uart$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart
+        6         slib_clock_div$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG2
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BIDET
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_CTS
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DCD
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_DSR
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_ED_RI
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_FEDET
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC_THRE_ED
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_PEDET
+        5         slib_edge_detect$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RCLK
+      288         slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RXFF
+      288         slib_fifo$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TXFF
+       15         slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_CTS
+       15         slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DCD
+       15         slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_DSR
+       15         slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IF_RI
+        1         slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_CTS
+        1         slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DCD
+        1         slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_DSR
+        1         slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_RI
+        1         slib_input_sync$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IS_SIN
+        8         uart_baudgen$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_BG16
+       20         uart_interrupt$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_IIC
+       85         uart_receiver$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX
+        9           slib_counter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_BRC
+       15           slib_input_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_IFSB
+       11           slib_mv_filter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_RX.RX_MVF
+       48         uart_transmitter$croc_chip.i_croc_soc.i_croc.i_uart.i_apb_uart.UART_TX
+        4       reg_to_apb$croc_chip.i_croc_soc.i_croc.i_uart.i_reg_uart_reg_to_apb
+       35     soc_ctrl_reg_top$croc_chip.i_croc_soc.i_croc.i_soc_ctrl
+        2       prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr
+        2         prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootaddr.wr_en_data_arb
+        2       prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode
+        2         prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_bootmode.wr_en_data_arb
+        2       prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus
+        2         prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_corestatus.wr_en_data_arb
+        2       prim_subreg$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen
+        2         prim_subreg_arb$croc_chip.i_croc_soc.i_croc.i_soc_ctrl.u_fetchen.wr_en_data_arb
+       45     tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[0].i_sram
+       45     tc_sram$croc_chip.i_croc_soc.i_croc.gen_sram_bank[1].i_sram
+      134     timer_unit$croc_chip.i_croc_soc.i_croc.i_timer
+        7       timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_hi_i
+        7       timer_unit_counter$croc_chip.i_croc_soc.i_croc.i_timer.counter_lo_i
+        8       timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_hi_i
+        8       timer_unit_counter_presc$croc_chip.i_croc_soc.i_croc.i_timer.prescaler_lo_i
+        1     rstgen_bypass$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass
+        1       tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_init_no
+        1       tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_n
+        1       tc_clk_mux2$croc_chip.i_croc_soc.i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no
+        1   sync$croc_chip.i_croc_soc.i_ext_intr_sync
+        2       addr_decode_dync$croc_chip.i_croc_soc.i_user.i_addr_decode_periphs.i_addr_decode_dync
+       13     obi_demux$croc_chip.i_croc_soc.i_user.i_obi_demux
+        7       delta_counter$croc_chip.i_croc_soc.i_user.i_obi_demux.i_counter
+        3     obi_err_sbr$croc_chip.i_croc_soc.i_user.i_user_err
+       17       fifo_v3$croc_chip.i_croc_soc.i_user.i_user_err.i_id_fifo
+
+        +----------Count including submodules.
+        | 
+     6712 wires
+    84607 wire bits
+     3630 public wires
+    50346 public wire bits
+     2188 ports
+    28936 port bits
+        - memories
+        - memory bits
+        - processes
+     5687 cells
+       12   $add_1
+        4   $add_2
+        2   $add_3
+        1   $add_30
+        2   $add_31
+        5   $add_32
+        1   $add_34
+        1   $add_4
+        1   $add_5
+        1   $add_6
+        2   $add_64
+        5   $add_7
+      160   $adff_1
+        1   $adff_10
+        1   $adff_11
+        1   $adff_14
+       50   $adff_2
+       15   $adff_3
+       11   $adff_32
+        9   $adff_4
+        1   $adff_41
+        1   $adff_6
+        1   $adff_64
+        1   $adff_8
+       50   $adffe_1
+       65   $adffe_11
+        2   $adffe_16
+        1   $adffe_19
+       60   $adffe_2
+        2   $adffe_24
+        2   $adffe_28
+       17   $adffe_3
+        1   $adffe_30
+        1   $adffe_31
+       73   $adffe_32
+        4   $adffe_34
+        9   $adffe_4
+        4   $adffe_5
+        6   $adffe_6
+        1   $adffe_64
+        8   $adffe_7
+       72   $adffe_8
+      867   $and_1
+        5   $and_128
+        1   $and_19
+        1   $and_2
+        1   $and_3
+       11   $and_32
+        7   $and_4
+        4   $and_5
+        1   $and_6
+       32   $bwmux
+        4   $dffe_2
+        4   $dffe_32
+        2   $dffe_7
+        2   $eq_1
+       44   $eq_10
+        1   $eq_11
+      157   $eq_12
+      128   $eq_2
+      106   $eq_3
+        6   $eq_32
+       75   $eq_4
+       40   $eq_5
+      142   $eq_6
+       68   $eq_7
+        3   $ge_12
+        1   $ge_3
+       21   $ge_32
+        1   $ge_5
+        2   $ge_7
+        6   $gt_2
+        1   $gt_3
+        4   $le_12
+        5   $le_2
+        2   $le_7
+      325   $logic_and_1
+       26   $logic_not_1
+        4   $logic_not_10
+        1   $logic_not_12
+        1   $logic_not_16
+       55   $logic_not_2
+       23   $logic_not_3
+       24   $logic_not_32
+        8   $logic_not_4
+        5   $logic_not_5
+        5   $logic_not_6
+        1   $logic_not_7
+        3   $logic_not_8
+        1   $logic_not_9
+       69   $logic_or_1
+        1   $lt_3
+       21   $lt_32
+        1   $lt_5
+      461   $mux_1
+        2   $mux_10
+       66   $mux_11
+        1   $mux_12
+        3   $mux_16
+        4   $mux_17
+        3   $mux_18
+      188   $mux_2
+        2   $mux_20
+        1   $mux_24
+        1   $mux_256
+        1   $mux_26
+        1   $mux_27
+        2   $mux_28
+        2   $mux_29
+       87   $mux_3
+        3   $mux_30
+        2   $mux_31
+      144   $mux_32
+        2   $mux_33
+        2   $mux_34
+        8   $mux_360
+       16   $mux_37
+        5   $mux_39
+       38   $mux_4
+        7   $mux_41
+        1   $mux_43
+        1   $mux_44
+        2   $mux_444
+        2   $mux_48
+        2   $mux_49
+       10   $mux_5
+        2   $mux_54
+        9   $mux_6
+       23   $mux_64
+       12   $mux_7
+       15   $mux_71
+        2   $mux_74
+       74   $mux_8
+        1   $mux_9
+        7   $ne_1
+       99   $ne_2
+       21   $ne_3
+       14   $ne_4
+        1   $ne_6
+        6   $neg_2
+        1   $neg_33
+      466   $not_1
+        1   $not_3
+        3   $not_32
+        2   $not_4
+        1   $not_5
+        4   $not_6
+      280   $or_1
+        1   $or_2
+        8   $or_32
+        1   $pmux_17_3
+        1   $pmux_1_10
+       42   $pmux_1_2
+       10   $pmux_1_3
+        4   $pmux_1_4
+        1   $pmux_1_5
+        1   $pmux_1_9
+        1   $pmux_29_2
+        1   $pmux_29_4
+       14   $pmux_2_2
+        7   $pmux_2_3
+        1   $pmux_2_5
+        1   $pmux_30_3
+        1   $pmux_31_3
+        1   $pmux_32_14
+        4   $pmux_32_2
+        1   $pmux_32_23
+        7   $pmux_32_3
+        3   $pmux_32_4
+        1   $pmux_32_5
+        2   $pmux_32_6
+        1   $pmux_32_8
+        1   $pmux_33_2
+        1   $pmux_3_2
+        6   $pmux_3_3
+        2   $pmux_3_6
+        1   $pmux_4_11
+        1   $pmux_4_12
+        2   $pmux_4_2
+        3   $pmux_4_3
+        5   $pmux_4_6
+        1   $pmux_4_7
+        1   $pmux_5_6
+        1   $pmux_5_7
+        1   $pmux_5_9
+        1   $pmux_64_4
+        1   $pmux_6_5
+        2   $pmux_7_2
+        1   $pmux_8_7
+        1   $pmux_9_3
+       43   $reduce_and_2
+       19   $reduce_and_3
+        7   $reduce_and_4
+        3   $reduce_and_5
+        4   $reduce_and_9
+        1   $reduce_bool_16
+       56   $reduce_bool_2
+        1   $reduce_bool_20
+       32   $reduce_bool_3
+        3   $reduce_bool_4
+        5   $reduce_bool_5
+        1   $reduce_bool_6
+        1   $reduce_bool_7
+        2   $reduce_or_10
+        1   $reduce_or_13
+        1   $reduce_or_137
+        1   $reduce_or_19
+       58   $reduce_or_2
+        1   $reduce_or_29
+       38   $reduce_or_3
+        2   $reduce_or_31
+        1   $reduce_or_32
+       13   $reduce_or_4
+        6   $reduce_or_5
+       10   $reduce_or_6
+        1   $reduce_or_7
+        6   $reduce_or_8
+        1   $reduce_or_9
+        1   $shift_33
+        1   $shiftx_33
+        3   $shl_32
+        1   $shr_32
+        1   $sshr_33
+        2   $sub_16
+       17   $sub_2
+        1   $sub_3
+        2   $sub_5
+        3   $sub_6
+       24   $xor_1
+        1   $xor_32
+        2   RM_IHPSG13_1P_256x64_c2_bm_bist
+        9   sg13g2_IOPadIn
+       32   sg13g2_IOPadInOut30mA
+        7   sg13g2_IOPadOut16mA
+        1   sg13g2_inv_1
+        4   sg13g2_mux2_1
+        1 submodules
+        1   croc_soc$croc_chip.i_croc_soc
+

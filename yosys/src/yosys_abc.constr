@@ -14,3 +14,5 @@
 # TODO: Student task 8
 # 8.1 Set driving cell
 # 8.2 Set output load
+set_driving_cell BUFX2
+set_load 0.015

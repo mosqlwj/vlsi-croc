@@ -9,16 +9,35 @@
 #         Enrico Zelioli  <ezelioli@iis.ee.ethz.ch>  
 #
 # Last Modification: 19.02.2025    
+if {[file exists "../technology"]} {
+	puts "0. Executing init_tech: load technology from ETHZ DZ cockpit"
+	set pdk_dir "../technology"
+	set pdk_cells_lib ${pdk_dir}/lib
+	set pdk_sram_lib  ${pdk_dir}/lib
+	set pdk_io_lib    ${pdk_dir}/lib
+} else {
+	puts "0. Executing init_tech: load technology from Github PDK"
+	if {![info exists pdk_dir]} {
+		set pdk_dir "../ihp13/pdk"
+	}
+	set pdk_cells_lib ${pdk_dir}/ihp-sg13g2/libs.ref/sg13g2_stdcell/lib
+	set pdk_sram_lib  ${pdk_dir}/ihp-sg13g2/libs.ref/sg13g2_sram/lib
+	set pdk_io_lib    ${pdk_dir}/ihp-sg13g2/libs.ref/sg13g2_io/lib
+}
+
+set tech_cells [list "$pdk_cells_lib/sg13g2_stdcell_typ_1p20V_25C.lib"]
+set tech_macros [glob -directory $pdk_sram_lib *_typ_1p20V_25C.lib]
+lappend tech_macros "$pdk_io_lib/sg13g2_io_typ_1p2V_3p3V_25C.lib"
 
 # Read library files
-set lib_dir "../technology/lib"
-read_liberty ${lib_dir}/sg13g2_stdcell_typ_1p20V_25C.lib
-read_liberty ${lib_dir}/RM_IHPSG13_1P_256x64_c2_bm_bist_typ_1p20V_25C.lib
-read_liberty ${lib_dir}/sg13g2_io_typ_1p2V_3p3V_25C.lib
+# set lib_dir "../technology/lib"
+read_liberty ${pdk_cells_lib}/sg13g2_stdcell_typ_1p20V_25C.lib
+read_liberty ${pdk_sram_lib}/RM_IHPSG13_1P_256x64_c2_bm_bist_typ_1p20V_25C.lib
+read_liberty ${pdk_io_lib}/sg13g2_io_typ_1p2V_3p3V_25C.lib
 
 # Load netlist
 # Student Task 12: Modify the path to the output netlist
-read_verilog ../yosys/out/croc.v
+read_verilog ../yosys/out/croc_openroad.v
 link_design croc_chip
 
 # Set constraints

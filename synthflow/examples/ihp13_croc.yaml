@@ -1,0 +1,140 @@
+# SynthFlow 示例配置: IHP SG13G2 工艺下的 Croc 芯片综合
+#
+# 使用方法:
+#   from synthflow import YosysSynthFlow
+#   flow = YosysSynthFlow.from_yaml("synthflow/examples/ihp13_croc.yaml")
+#   result = flow.run()
+#
+# 或命令行:
+#   python -m synthflow.flow synthflow/examples/ihp13_croc.yaml
+
+# 项目根目录（所有相对路径的解析基准）
+base_dir: ../..
+
+output_dir: build/synth/ihp13_croc
+
+design:
+  name: croc
+  top: croc_chip
+
+  # 使用 yosys-slang 前端（推荐，支持完整 SystemVerilog）
+  use_slang_frontend: true
+
+  # 使用 filelist（包含 include 路径、宏定义、所有源文件）
+  filelists:
+    - croc.flist
+
+  # 如果不使用 filelist，可以单独指定 RTL 文件
+  # rtl_files:
+  #   - ihp13/tc_clk.sv
+  #   - ihp13/tc_sram.sv
+  #   - rtl/croc_pkg.sv
+  #   - rtl/croc_chip.sv
+  #   ...
+
+  include_dirs:
+    - rtl
+    - rtl/include
+    - rtl/common_cells/include
+    - rtl/obi/include
+    - rtl/register_interface/include
+    - rtl/apb/include
+    - rtl/cve2/rtl
+
+  defines:
+    - SYNTHESIS
+
+  blackbox_files: []
+
+technology:
+  name: ihp-sg13g2
+
+  liberty_files:
+    # 标准单元库 (typical corner)
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib
+    # SRAM 宏单元库
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_64x64_c2_bm_bist_typ_1p20V_25C.lib
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_256x64_c2_bm_bist_typ_1p20V_25C.lib
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_512x64_c2_bm_bist_typ_1p20V_25C.lib
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_1024x64_c2_bm_bist_typ_1p20V_25C.lib
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_sram/lib/RM_IHPSG13_1P_2048x64_c2_bm_bist_typ_1p20V_25C.lib
+    # IO Pad 库
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib
+
+  lef_files:
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_stdcell/techlef/sg13g2_stdcell.tlef
+    - ihp13/pdk/ihp-sg13g2/libs.ref/sg13g2_stdcell/lef/sg13g2_stdcell.lef
+
+  dont_use: []
+
+  # IHP SG13G2 标准单元名称
+  tiehi_cell: sg13g2_tiehi
+  tielo_cell: sg13g2_tielo
+  # tie cell 的输出端口名（用于 hilomap）
+  tiehi_port: L_HI
+  tielo_port: L_LO
+  buffer_cell: sg13g2_buf_1
+  inverter_cell: sg13g2_inv_1
+  driving_cell: sg13g2_buf_1
+
+constraints:
+  clocks:
+    - name: clk_sys
+      port: clk_i
+      period_ns: 10.0  # 100 MHz
+
+  resets:
+    - name: rst_n
+      port: rst_ni
+      active_low: true
+
+  input_delay_ns: 0.0
+  output_delay_ns: 0.0
+  driving_cell: sg13g2_buf_1
+  output_load_pf: 0.015
+
+flow:
+  flatten: false
+
+  # 保留关键模块层次（防止 flatten 破坏）
+  preserve_hierarchy_patterns:
+    - croc_soc        # 保留 SoC 层次
+    - croc_domain     # 保留时钟域层次
+    - user_domain     # 保留用户域层次
+    - core_wrap       # 保留 CPU 核层次
+    - cve2_register_file_ff  # 保留寄存器堆
+    - cve2_cs_registers      # 保留 CS 寄存器
+    - dmi_jtag        # 保留 JTAG 调试
+    - dm_top          # 保留调试模块
+    - gpio            # 保留 GPIO
+    - timer_unit      # 保留定时器
+    - soc_ctrl_reg_top
+    - tc_clk          # 保留时钟分频器
+    - tc_sram         # 保留 SRAM 封装
+    - cdc_            # 保留跨时钟域模块
+    - sync            # 保留同步器
+
+  # 黑盒化 SRAM blackbox 模块
+  blackbox_patterns:
+    - tc_sram_blackbox
+
+  use_abc: true
+  # 使用 LMS 优化脚本
+  abc_script: yosys/scripts/abc-opt.script
+  # ABC 约束文件（驱动单元+负载）
+  abc_constr_file: yosys/src/abc.constr
+  abc_delay_target_ns: 10.0
+
+  map_memory: false
+  memory_strategy: blackbox
+
+  write_netlist: true
+  write_json: true
+  write_blif: false
+  write_debug_netlist: true
+  preserve_dff_names: true
+  map_dont_touch_to_keep: true
+  hilomap_singleton: true
+
+  run_sta: false
+  prepare_openroad: true
