@@ -1,0 +1,1770 @@
+OpenSTA Timing Report for croc_chip
+Clock: clk_sys, Period: 10 ns
+Generated: Thu Jun 25 19:35:16 CST 2026
+===============================================
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_95__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.17    9.08 ^ i_croc_soc/i_croc/i_core_wrap/_07255_/X (sg13g2_and4_1)
+   0.11    9.19 ^ i_croc_soc/i_croc/i_core_wrap/_07265_/X (sg13g2_and2_1)
+   0.13    9.32 ^ i_croc_soc/i_croc/i_core_wrap/_07291_/X (sg13g2_and3_1)
+   0.11    9.43 ^ i_croc_soc/i_croc/i_core_wrap/_07293_/X (sg13g2_and2_1)
+   0.08    9.51 v i_croc_soc/i_croc/i_core_wrap/_07305_/Y (sg13g2_nand3_1)
+   0.08    9.59 ^ i_croc_soc/i_croc/i_core_wrap/_07306_/Y (sg13g2_a21oi_1)
+   0.03    9.63 v i_croc_soc/i_croc/i_core_wrap/_07307_/Y (sg13g2_a21oi_1)
+   0.00    9.63 v i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_95__reg/D (sg13g2_dfrbpq_1)
+           9.63   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_95__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.63   data arrival time
+---------------------------------------------------------
+           0.25   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_94__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.17    9.08 ^ i_croc_soc/i_croc/i_core_wrap/_07255_/X (sg13g2_and4_1)
+   0.11    9.19 ^ i_croc_soc/i_croc/i_core_wrap/_07265_/X (sg13g2_and2_1)
+   0.13    9.32 ^ i_croc_soc/i_croc/i_core_wrap/_07291_/X (sg13g2_and3_1)
+   0.11    9.43 ^ i_croc_soc/i_croc/i_core_wrap/_07293_/X (sg13g2_and2_1)
+   0.06    9.49 v i_croc_soc/i_croc/i_core_wrap/_07294_/Y (sg13g2_a21oi_1)
+   0.06    9.55 ^ i_croc_soc/i_croc/i_core_wrap/_07295_/Y (sg13g2_nor2_1)
+   0.03    9.59 v i_croc_soc/i_croc/i_core_wrap/_07296_/Y (sg13g2_a21oi_1)
+   0.00    9.59 v i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_94__reg/D (sg13g2_dfrbpq_1)
+           9.59   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_94__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.59   data arrival time
+---------------------------------------------------------
+           0.29   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_93__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.17    9.08 ^ i_croc_soc/i_croc/i_core_wrap/_07255_/X (sg13g2_and4_1)
+   0.11    9.19 ^ i_croc_soc/i_croc/i_core_wrap/_07265_/X (sg13g2_and2_1)
+   0.09    9.28 v i_croc_soc/i_croc/i_core_wrap/_07275_/Y (sg13g2_nand3_1)
+   0.11    9.39 v i_croc_soc/i_croc/i_core_wrap/_07276_/X (sg13g2_xor2_1)
+   0.07    9.46 ^ i_croc_soc/i_croc/i_core_wrap/_07283_/Y (sg13g2_o21ai_1)
+   0.00    9.46 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_93__reg/D (sg13g2_dfrbpq_1)
+           9.46   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_93__reg/CLK (sg13g2_dfrbpq_1)
+  -0.13    9.87   library setup time
+           9.87   data required time
+---------------------------------------------------------
+           9.87   data required time
+          -9.46   data arrival time
+---------------------------------------------------------
+           0.41   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_92__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.17    9.08 ^ i_croc_soc/i_croc/i_core_wrap/_07255_/X (sg13g2_and4_1)
+   0.11    9.19 ^ i_croc_soc/i_croc/i_core_wrap/_07265_/X (sg13g2_and2_1)
+   0.06    9.25 v i_croc_soc/i_croc/i_core_wrap/_07266_/Y (sg13g2_nand2_1)
+   0.10    9.35 v i_croc_soc/i_croc/i_core_wrap/_07267_/X (sg13g2_xor2_1)
+   0.07    9.42 ^ i_croc_soc/i_croc/i_core_wrap/_07274_/Y (sg13g2_a21oi_1)
+   0.00    9.42 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_92__reg/D (sg13g2_dfrbpq_1)
+           9.42   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_92__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.42   data arrival time
+---------------------------------------------------------
+           0.46   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_91__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.17    9.08 ^ i_croc_soc/i_croc/i_core_wrap/_07255_/X (sg13g2_and4_1)
+   0.06    9.14 v i_croc_soc/i_croc/i_core_wrap/_07256_/Y (sg13g2_nand2_1)
+   0.10    9.25 v i_croc_soc/i_croc/i_core_wrap/_07257_/X (sg13g2_xor2_1)
+   0.07    9.31 ^ i_croc_soc/i_croc/i_core_wrap/_07264_/Y (sg13g2_a21oi_1)
+   0.00    9.31 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_91__reg/D (sg13g2_dfrbpq_1)
+           9.31   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_91__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.31   data arrival time
+---------------------------------------------------------
+           0.56   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_90__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.13    9.04 v i_croc_soc/i_croc/i_core_wrap/_07245_/Y (sg13g2_nand4_1)
+   0.11    9.15 v i_croc_soc/i_croc/i_core_wrap/_07246_/Y (sg13g2_xnor2_1)
+   0.11    9.26 v i_croc_soc/i_croc/i_core_wrap/_07254_/X (sg13g2_a21o_1)
+   0.00    9.26 v i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_90__reg/D (sg13g2_dfrbpq_1)
+           9.26   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_90__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.26   data arrival time
+---------------------------------------------------------
+           0.62   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_89__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.10    9.00 v i_croc_soc/i_croc/i_core_wrap/_07232_/Y (sg13g2_nand3_1)
+   0.11    9.12 v i_croc_soc/i_croc/i_core_wrap/_07233_/X (sg13g2_xor2_1)
+   0.07    9.18 ^ i_croc_soc/i_croc/i_core_wrap/_07244_/Y (sg13g2_a21oi_1)
+   0.00    9.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_89__reg/D (sg13g2_dfrbpq_1)
+           9.18   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_89__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.18   data arrival time
+---------------------------------------------------------
+           0.69   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_88__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.12    8.91 ^ i_croc_soc/i_croc/i_core_wrap/_07221_/X (sg13g2_and2_1)
+   0.07    8.97 v i_croc_soc/i_croc/i_core_wrap/_07222_/Y (sg13g2_nand2_1)
+   0.10    9.08 v i_croc_soc/i_croc/i_core_wrap/_07223_/X (sg13g2_xor2_1)
+   0.07    9.15 ^ i_croc_soc/i_croc/i_core_wrap/_07231_/Y (sg13g2_a21oi_1)
+   0.00    9.15 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_88__reg/D (sg13g2_dfrbpq_1)
+           9.15   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_88__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.15   data arrival time
+---------------------------------------------------------
+           0.73   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_87__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.17    8.79 ^ i_croc_soc/i_croc/i_core_wrap/_07210_/X (sg13g2_and4_1)
+   0.06    8.85 v i_croc_soc/i_croc/i_core_wrap/_07211_/Y (sg13g2_nand2_1)
+   0.10    8.96 v i_croc_soc/i_croc/i_core_wrap/_07212_/X (sg13g2_xor2_1)
+   0.07    9.02 ^ i_croc_soc/i_croc/i_core_wrap/_07220_/Y (sg13g2_a21oi_1)
+   0.00    9.02 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_87__reg/D (sg13g2_dfrbpq_1)
+           9.02   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_87__reg/CLK (sg13g2_dfrbpq_1)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -9.02   data arrival time
+---------------------------------------------------------
+           0.85   slack (MET)
+
+
+Startpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_86__reg
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/CLK (sg13g2_dfrbpq_1)
+   0.18    0.18 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.id_stage_i.controller_i.instr_i_20__reg/Q (sg13g2_dfrbpq_1)
+   0.12    0.30 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3972_/X (sg13g2_buf_1)
+   0.14    0.43 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_3998_/X (sg13g2_buf_2)
+   0.23    0.66 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4373_/X (sg13g2_buf_2)
+   0.27    0.94 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4483_/X (sg13g2_mux4_1)
+   0.15    1.08 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4493_/Y (sg13g2_a221oi_1)
+   0.15    1.23 v i_croc_soc/i_croc/i_core_wrap/i_ibex.register_file_i/_4494_/Y (sg13g2_nand3_1)
+   0.11    1.34 v i_croc_soc/i_croc/i_core_wrap/_05684_/X (sg13g2_and2_1)
+   0.25    1.59 ^ i_croc_soc/i_croc/i_core_wrap/_05692_/Y (sg13g2_o21ai_1)
+   0.26    1.85 ^ i_croc_soc/i_croc/i_core_wrap/_05936_/Y (sg13g2_xnor2_1)
+   0.17    2.02 v i_croc_soc/i_croc/i_core_wrap/_05947_/Y (sg13g2_nand4_1)
+   0.12    2.14 ^ i_croc_soc/i_croc/i_core_wrap/_05948_/Y (sg13g2_nor2_1)
+   0.13    2.27 v i_croc_soc/i_croc/i_core_wrap/_05949_/Y (sg13g2_nand4_1)
+   0.10    2.37 ^ i_croc_soc/i_croc/i_core_wrap/_05958_/Y (sg13g2_a21oi_1)
+   0.12    2.50 v i_croc_soc/i_croc/i_core_wrap/_05959_/Y (sg13g2_nand3_1)
+   0.06    2.56 ^ i_croc_soc/i_croc/i_core_wrap/_05960_/Y (sg13g2_nand2_1)
+   0.09    2.65 v i_croc_soc/i_croc/i_core_wrap/_05976_/Y (sg13g2_a22oi_1)
+   0.09    2.74 ^ i_croc_soc/i_croc/i_core_wrap/_06013_/Y (sg13g2_nand2b_1)
+   0.17    2.91 v i_croc_soc/i_croc/i_core_wrap/_06181_/X (sg13g2_mux2_1)
+   0.16    3.07 v i_croc_soc/i_croc/i_core_wrap/_06182_/Y (sg13g2_xnor2_1)
+   0.15    3.22 v i_croc_soc/i_croc/i_core_wrap/_07277_/X (sg13g2_mux2_1)
+   0.12    3.34 ^ i_croc_soc/i_croc/i_core_wrap/_07280_/Y (sg13g2_a221oi_1)
+   0.11    3.45 ^ i_croc_soc/i_croc/i_core_wrap/_07282_/X (sg13g2_or2_1)
+   0.10    3.55 v i_croc_soc/i_croc/i_core_wrap/_08470_/Y (sg13g2_o21ai_1)
+   0.19    3.74 v i_croc_soc/i_croc/i_core_wrap/_08966_/X (sg13g2_mux2_1)
+   0.15    3.89 ^ i_croc_soc/i_croc/_3360_/Y (sg13g2_nor3_1)
+   0.09    3.98 v i_croc_soc/i_croc/_3361_/Y (sg13g2_nand2_1)
+   0.13    4.11 ^ i_croc_soc/i_croc/_3362_/Y (sg13g2_nor3_1)
+   0.19    4.30 v i_croc_soc/i_croc/_3363_/X (sg13g2_mux2_1)
+   0.23    4.53 ^ i_croc_soc/i_croc/_3365_/Y (sg13g2_a221oi_1)
+   0.10    4.63 v i_croc_soc/i_croc/_3448_/Y (sg13g2_nor3_2)
+   0.15    4.79 ^ i_croc_soc/i_croc/_3613_/Y (sg13g2_a221oi_1)
+   0.13    4.92 ^ i_croc_soc/i_croc/_3615_/Y (sg13g2_nand2b_1)
+   0.12    5.03 ^ i_croc_soc/i_croc/_3616_/X (sg13g2_and2_1)
+   0.12    5.15 ^ i_croc_soc/i_croc/_3617_/X (sg13g2_buf_4)
+   0.16    5.31 v i_croc_soc/i_croc/_3618_/X (sg13g2_mux2_1)
+   0.13    5.44 v i_croc_soc/i_croc/_3619_/X (sg13g2_buf_1)
+   0.07    5.51 ^ i_croc_soc/i_croc/_3620_/Y (sg13g2_nand2_1)
+   0.09    5.60 ^ i_croc_soc/i_croc/_4462_/X (sg13g2_and2_1)
+   0.06    5.66 v i_croc_soc/i_croc/_4465_/Y (sg13g2_o21ai_1)
+   0.04    5.70 ^ i_croc_soc/i_croc/_4466_/Y (sg13g2_nand3_1)
+   0.13    5.83 ^ i_croc_soc/i_croc/_4467_/X (sg13g2_buf_1)
+   0.17    6.00 ^ i_croc_soc/i_croc/_4468_/X (sg13g2_buf_1)
+   0.09    6.10 v i_croc_soc/i_croc/_4469_/Y (sg13g2_nor2_1)
+   0.07    6.17 ^ i_croc_soc/i_croc/i_gpio/_1052_/Y (sg13g2_nand2_1)
+   0.08    6.25 v i_croc_soc/i_croc/i_gpio/_1215_/Y (sg13g2_nand3_1)
+   0.05    6.30 ^ i_croc_soc/i_croc/i_gpio/_1216_/Y (sg13g2_o21ai_1)
+   0.08    6.38 v i_croc_soc/i_croc/_5773_/Y (sg13g2_a22oi_1)
+   0.15    6.53 ^ i_croc_soc/i_croc/_5775_/Y (sg13g2_o21ai_1)
+   0.09    6.63 v i_croc_soc/i_croc/_6023_/Y (sg13g2_a21oi_1)
+   0.08    6.71 v i_croc_soc/i_croc/_6024_/X (sg13g2_and2_1)
+   0.16    6.87 ^ i_croc_soc/i_croc/_6025_/Y (sg13g2_nor3_1)
+   0.16    7.04 ^ i_croc_soc/i_croc/i_core_wrap/_06514_/Y (sg13g2_nor2b_1)
+   0.10    7.13 ^ i_croc_soc/i_croc/i_core_wrap/_06515_/X (sg13g2_a21o_1)
+   0.04    7.17 v i_croc_soc/i_croc/i_core_wrap/_06880_/Y (sg13g2_nor2_1)
+   0.10    7.27 ^ i_croc_soc/i_croc/i_core_wrap/_06881_/Y (sg13g2_nand3_1)
+   0.14    7.41 ^ i_croc_soc/i_croc/i_core_wrap/_06966_/X (sg13g2_and2_1)
+   0.16    7.57 v i_croc_soc/i_croc/i_core_wrap/_06997_/Y (sg13g2_nand4_1)
+   0.14    7.71 ^ i_croc_soc/i_croc/i_core_wrap/_07012_/Y (sg13g2_nor2_1)
+   0.22    7.93 ^ i_croc_soc/i_croc/i_core_wrap/_07053_/X (sg13g2_and4_1)
+   0.20    8.13 ^ i_croc_soc/i_croc/i_core_wrap/_07101_/X (sg13g2_and4_1)
+   0.20    8.33 ^ i_croc_soc/i_croc/i_core_wrap/_07133_/X (sg13g2_and4_1)
+   0.17    8.50 ^ i_croc_soc/i_croc/i_core_wrap/_07173_/X (sg13g2_and4_1)
+   0.12    8.62 ^ i_croc_soc/i_croc/i_core_wrap/_07174_/X (sg13g2_and2_1)
+   0.13    8.75 v i_croc_soc/i_croc/i_core_wrap/_07201_/Y (sg13g2_nand4_1)
+   0.12    8.87 v i_croc_soc/i_croc/i_core_wrap/_07202_/X (sg13g2_xor2_1)
+   0.08    8.94 ^ i_croc_soc/i_croc/i_core_wrap/_07209_/Y (sg13g2_o21ai_1)
+   0.00    8.94 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_86__reg/D (sg13g2_dfrbpq_1)
+           8.94   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/i_core_wrap/i_ibex.crash_dump_o_86__reg/CLK (sg13g2_dfrbpq_1)
+  -0.13    9.87   library setup time
+           9.87   data required time
+---------------------------------------------------------
+           9.87   data required time
+          -8.94   data arrival time
+---------------------------------------------------------
+           0.93   slack (MET)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_100__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_100__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_100__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_101__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_101__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_101__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_102__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_102__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_102__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_103__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_103__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_103__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_104__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_104__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_104__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_105__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_105__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_105__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_106__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_106__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_106__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_107__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_107__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_107__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_108__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_108__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_108__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_109__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_109__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_109__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_110__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_110__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_110__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_111__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_111__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_111__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_112__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_112__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_112__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_113__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_113__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_113__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_114__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_114__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_114__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_115__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_115__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_115__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_116__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_116__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_116__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_121__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_121__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_121__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_124__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_124__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_124__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/all_periph_obi_rsp_125__reg
+          (recovery check against rising-edge clock clk_sys)
+Path Group: asynchronous
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/CLK (sg13g2_dfrbpq_1)
+   0.16    0.16 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.synch_regs_q_3__reg/Q (sg13g2_dfrbpq_1)
+  50.13   50.29 ^ i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X (sg13g2_mux2_1)
+   0.00   50.29 ^ i_croc_soc/i_croc/all_periph_obi_rsp_125__reg/RESET_B (sg13g2_dfrbpq_1)
+          50.29   data arrival time
+
+  10.00   10.00   clock clk_sys (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ i_croc_soc/i_croc/all_periph_obi_rsp_125__reg/CLK (sg13g2_dfrbpq_1)
+  -9.51    0.49   library recovery time
+           0.49   data required time
+---------------------------------------------------------
+           0.49   data required time
+         -50.29   data arrival time
+---------------------------------------------------------
+         -49.80   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg/CLK (sg13g2_dfrbpq_1)
+   0.19    0.19 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg/Q (sg13g2_dfrbpq_1)
+   0.07    0.26 v i_croc_soc/i_croc/_5236_/Y (sg13g2_nand3_1)
+   0.05    0.31 ^ i_croc_soc/i_croc/_5237_/Y (sg13g2_nand3_1)
+   0.08    0.39 ^ i_croc_soc/i_croc/_5241_/X (sg13g2_and2_1)
+   0.00    0.39 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_ADDR[1] (RM_IHPSG13_1P_256x64_c2_bm_bist)
+           0.39   data arrival time
+
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_CLK (RM_IHPSG13_1P_256x64_c2_bm_bist)
+   0.48    0.48   library hold time
+           0.48   data required time
+---------------------------------------------------------
+           0.48   data required time
+          -0.39   data arrival time
+---------------------------------------------------------
+          -0.09   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg/CLK (sg13g2_dfrbpq_1)
+   0.19    0.19 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[4]_reg/Q (sg13g2_dfrbpq_1)
+   0.07    0.26 v i_croc_soc/i_croc/_4957_/Y (sg13g2_nand3_1)
+   0.05    0.31 ^ i_croc_soc/i_croc/_4958_/Y (sg13g2_nand3_1)
+   0.08    0.39 ^ i_croc_soc/i_croc/_4962_/X (sg13g2_and2_1)
+   0.00    0.39 ^ i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut/A_ADDR[1] (RM_IHPSG13_1P_256x64_c2_bm_bist)
+           0.39   data arrival time
+
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut/A_CLK (RM_IHPSG13_1P_256x64_c2_bm_bist)
+   0.48    0.48   library hold time
+           0.48   data required time
+---------------------------------------------------------
+           0.48   data required time
+          -0.39   data arrival time
+---------------------------------------------------------
+          -0.09   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg/CLK (sg13g2_dfrbpq_1)
+   0.19    0.19 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg/Q (sg13g2_dfrbpq_1)
+   0.07    0.26 v i_croc_soc/i_croc/_5243_/Y (sg13g2_nand3_1)
+   0.05    0.31 ^ i_croc_soc/i_croc/_5244_/Y (sg13g2_nand3_1)
+   0.09    0.40 ^ i_croc_soc/i_croc/_5248_/X (sg13g2_and2_1)
+   0.00    0.40 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_ADDR[2] (RM_IHPSG13_1P_256x64_c2_bm_bist)
+           0.40   data arrival time
+
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_CLK (RM_IHPSG13_1P_256x64_c2_bm_bist)
+   0.47    0.47   library hold time
+           0.47   data required time
+---------------------------------------------------------
+           0.47   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+          -0.08   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg/CLK (sg13g2_dfrbpq_1)
+   0.19    0.19 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[5]_reg/Q (sg13g2_dfrbpq_1)
+   0.07    0.26 v i_croc_soc/i_croc/_4964_/Y (sg13g2_nand3_1)
+   0.05    0.31 ^ i_croc_soc/i_croc/_4965_/Y (sg13g2_nand3_1)
+   0.09    0.40 ^ i_croc_soc/i_croc/_4969_/X (sg13g2_and2_1)
+   0.00    0.40 ^ i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut/A_ADDR[2] (RM_IHPSG13_1P_256x64_c2_bm_bist)
+           0.40   data arrival time
+
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ i_croc_soc/i_croc/gen_sram_bank[0].i_sram/gen_512x32xBx1.i_cut/A_CLK (RM_IHPSG13_1P_256x64_c2_bm_bist)
+   0.47    0.47   library hold time
+           0.47   data required time
+---------------------------------------------------------
+           0.47   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+          -0.08   slack (VIOLATED)
+
+
+Startpoint: i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[6]_reg
+            (rising edge-triggered flip-flop clocked by clk_sys)
+Endpoint: i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut
+          (rising edge-triggered flip-flop clocked by clk_sys)
+Path Group: clk_sys
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[6]_reg/CLK (sg13g2_dfrbpq_1)
+   0.19    0.19 ^ i_croc_soc/i_croc/i_dm_top.i_dm_top/master_add_o[6]_reg/Q (sg13g2_dfrbpq_1)
+   0.07    0.26 v i_croc_soc/i_croc/_5250_/Y (sg13g2_nand3_1)
+   0.05    0.31 ^ i_croc_soc/i_croc/_5251_/Y (sg13g2_nand3_1)
+   0.09    0.40 ^ i_croc_soc/i_croc/_5255_/X (sg13g2_and2_1)
+   0.00    0.40 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_ADDR[3] (RM_IHPSG13_1P_256x64_c2_bm_bist)
+           0.40   data arrival time
+
+   0.00    0.00   clock clk_sys (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ i_croc_soc/i_croc/gen_sram_bank[1].i_sram/gen_512x32xBx1.i_cut/A_CLK (RM_IHPSG13_1P_256x64_c2_bm_bist)
+   0.46    0.46   library hold time
+           0.46   data required time
+---------------------------------------------------------
+           0.46   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+          -0.06   slack (VIOLATED)
+
+
+worst slack max -49.80
+worst slack min -0.09
+tns max -240514.78
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+i_croc_soc/i_croc/all_periph_obi_rsp_100__reg/RESET_B    2.51   72.67  -70.16 (VIOLATED)
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X      8   3552  -3544 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+i_croc_soc/i_rstgen.i_rstgen_bypass.i_tc_clk_mux2_rst_no/i_mux/X    0.30   18.09  -17.79 (VIOLATED)
+
+                                     Required  Actual
+Pin                                    Width   Width   Slack
+------------------------------------------------------------
+i_croc_soc/i_croc/all_periph_obi_rsp_100__reg/CLK (low)   26.63    6.78  -19.85 (VIOLATED)
+
